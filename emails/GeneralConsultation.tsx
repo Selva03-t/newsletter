@@ -54,7 +54,7 @@ export default function GeneralConsultation() {
           {/* CTA #1 — outline button */}
           <Section style={{ padding: '24px 40px', textAlign: 'center' }}>
             <Button
-              href="https://www.astroved.com/astro-services/vedic-astrology-report"
+              href="https://www.astroved.com/reports/yearly-horoscope-predictions?promo=SL_horoscope_predictions"
               style={{ backgroundColor: 'transparent', color: PLUM, fontWeight: 'bold', fontSize: '14px', fontFamily: fontSerif, padding: '12px 32px', textDecoration: 'none', display: 'inline-block', border: `1.5px solid ${PLUM}`, borderRadius: '0' }}
             >
               Open My Reading
@@ -123,7 +123,7 @@ export default function GeneralConsultation() {
           {/* CTA #2 — outline */}
           <Section style={{ padding: '28px 40px', textAlign: 'center' }}>
             <Button
-              href="https://www.astroved.com/astro-services/vedic-astrology-report"
+              href="https://www.astroved.com/reports/yearly-horoscope-predictions?promo=SL_horoscope_predictions"
               style={{ backgroundColor: 'transparent', color: PLUM, fontWeight: 'bold', fontSize: '14px', fontFamily: fontSerif, padding: '12px 32px', textDecoration: 'none', display: 'inline-block', border: `1.5px solid ${PLUM}`, borderRadius: '0' }}
             >
               Show Me My Reading
@@ -146,7 +146,7 @@ export default function GeneralConsultation() {
             <Hr style={{ borderColor: HAIRLINE, margin: '0 0 24px 0' }} />
             <Section style={{ textAlign: 'center' }}>
               <Button
-                href="https://www.astroved.com/astro-services/vedic-astrology-report"
+                href="https://www.astroved.com/reports/yearly-horoscope-predictions?promo=SL_horoscope_predictions"
                 style={{ backgroundColor: PLUM, color: WHITE, fontWeight: 'bold', fontSize: '14px', fontFamily: fontSerif, padding: '12px 32px', textDecoration: 'none', display: 'inline-block', border: `1.5px solid ${PLUM}`, borderRadius: '0' }}
               >
                 Unlock Reading
@@ -168,7 +168,7 @@ export default function GeneralConsultation() {
           {/* CTA #3 — filled plum */}
           <Section style={{ padding: '0 40px 16px', textAlign: 'center' }}>
             <Button
-              href="https://www.astroved.com/astro-services/vedic-astrology-report"
+              href="https://www.astroved.com/reports/yearly-horoscope-predictions?promo=SL_horoscope_predictions"
               style={{ backgroundColor: PLUM, color: WHITE, fontWeight: 'bold', fontSize: '15px', fontFamily: fontSerif, padding: '14px 40px', textDecoration: 'none', display: 'inline-block', border: `1.5px solid ${PLUM}`, borderRadius: '0' }}
             >
               Get My Reading Now
@@ -179,7 +179,7 @@ export default function GeneralConsultation() {
           <Section style={{ padding: '12px 40px 28px', textAlign: 'center' }}>
             <Text style={{ color: GREY, fontSize: '12px', fontFamily: fontSerif, fontStyle: 'italic', margin: 0 }}>
               Delivered in 72 hours · PDF on email ·{' '}
-              <Link href="https://www.astroved.com/astro-services/vedic-astrology-report" style={{ color: GREY, textDecoration: 'underline' }}>See details</Link>
+              <Link href="https://www.astroved.com/reports/yearly-horoscope-predictions?promo=SL_horoscope_predictions" style={{ color: GREY, textDecoration: 'underline' }}>See details</Link>
             </Text>
           </Section>
 
@@ -191,7 +191,7 @@ export default function GeneralConsultation() {
           <Section style={{ padding: '24px 40px' }}>
             <Text style={{ color: GREY, fontSize: '13px', fontFamily: fontSerif, fontStyle: 'italic', margin: 0, lineHeight: '1.7' }}>
               P.S. Only 3 days remain before your planetary period shifts on Nov 15.{' '}
-              <Link href="https://www.astroved.com/astro-services/vedic-astrology-report" style={{ color: PLUM, textDecoration: 'underline' }}>Open your reading here.</Link>
+              <Link href="https://www.astroved.com/reports/yearly-horoscope-predictions?promo=SL_horoscope_predictions" style={{ color: PLUM, textDecoration: 'underline' }}>Open your reading here.</Link>
             </Text>
           </Section>
 

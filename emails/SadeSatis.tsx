@@ -57,7 +57,7 @@ export default function SadeSatis() {
           {/* CTA #1 */}
           <Section style={{ padding: '0 40px 32px', textAlign: 'center' }}>
             <Button
-              href="https://www.astroved.com/astro-services/sade-sati-report"
+              href="https://www.astroved.com/reports/yearly-horoscope-predictions?promo=SL_horoscope_predictions"
               style={{ backgroundColor: VERMILLION, color: WHITE, fontWeight: 'bold', fontSize: '15px', fontFamily: fontSans, padding: '14px 36px', textDecoration: 'none', display: 'inline-block', borderRadius: '4px', letterSpacing: '0.5px' }}
             >
               Show Me My Saturn Transit Path
@@ -109,7 +109,7 @@ export default function SadeSatis() {
 
           {/* DARK UNLOCK BOX & DISCOUNT */}
           <Section style={{ padding: '8px 32px 32px' }}>
-            <Section style={{ backgroundColor: BURGUNDY, padding: '32px 24px', borderRadius: '6px', textAlign: 'center' }}>
+            <Section style={{ backgroundColor: BURGUNDY, padding: '32px 24px', textAlign: 'center' }}>
               <Text style={{ color: GOLD, fontSize: '11px', fontWeight: 'bold', letterSpacing: '2px', textTransform: 'uppercase', fontFamily: fontSans, margin: '0 0 12px 0' }}>
                 🔒 The Window is Closing
               </Text>
@@ -117,13 +117,13 @@ export default function SadeSatis() {
                 Saturn enters Aries soon. Prepare before the shift.
               </Text>
               
-              <Text style={{ color: SAFFRON, fontSize: '12px', fontWeight: 'bold', letterSpacing: '1px', fontFamily: fontSans, border: `1px solid ${GOLD}`, display: 'inline-block', padding: '6px 20px', borderRadius: '4px', margin: '0 0 24px 0', backgroundColor: GOLD_LIGHT }}>
+              <Text style={{ color: SAFFRON, fontSize: '12px', fontWeight: 'bold', letterSpacing: '1px', fontFamily: fontSans, border: `1px solid ${GOLD}`, display: 'inline-block', padding: '6px 20px', margin: '0 0 24px 0', backgroundColor: GOLD_LIGHT }}>
                 ◈ Claim 25% Off Today ◈
               </Text>
               
               <Section>
                 <Button
-                  href="https://www.astroved.com/astro-services/sade-sati-report"
+                  href="https://www.astroved.com/reports/yearly-horoscope-predictions?promo=SL_horoscope_predictions"
                   style={{ backgroundColor: GOLD, color: BURGUNDY, fontWeight: 'bold', fontSize: '15px', fontFamily: fontSans, padding: '14px 32px', textDecoration: 'none', display: 'inline-block', borderRadius: '4px' }}
                 >
                   Access My Vedic Defense Plan

@@ -28,7 +28,7 @@ export default function CareerWealthWinBack() {
 
           {/* URGENCY */}
           <Section style={{ padding: '20px 40px 0', textAlign: 'center' }}>
-            <Text style={{ color: WHITE, fontSize: '12px', fontWeight: 'bold', fontFamily: fontSans, letterSpacing: '1px', backgroundColor: EMERALD_MID, display: 'inline-block', padding: '6px 20px', borderRadius: '999px', margin: 0 }}>
+            <Text style={{ color: WHITE, fontSize: '12px', fontWeight: 'bold', fontFamily: fontSans, letterSpacing: '1px', backgroundColor: EMERALD_MID, display: 'inline-block', padding: '6px 20px', margin: 0 }}>
               ◆ July 20 · ONLY 3 DAYS LEFT ◆
             </Text>
           </Section>
@@ -48,8 +48,8 @@ export default function CareerWealthWinBack() {
 
           {/* CTA #1 */}
           <Section style={{ padding: '16px 40px 32px', textAlign: 'center' }}>
-            <Button href="https://www.astroved.com/astro-services/career-astrology-report"
-              style={{ backgroundColor: EMERALD, color: WHITE, fontWeight: 'bold', fontSize: '15px', padding: '14px 40px', textDecoration: 'none', display: 'inline-block', borderRadius: '8px' }}>
+            <Button href="https://www.astroved.com/reports/yearly-horoscope-predictions?promo=SL_horoscope_predictions"
+              style={{ backgroundColor: EMERALD, color: WHITE, fontWeight: 'bold', fontSize: '15px', padding: '14px 40px', textDecoration: 'none', display: 'inline-block' }}>
               See My Opportunities
             </Button>
           </Section>
@@ -73,7 +73,7 @@ export default function CareerWealthWinBack() {
           </Section>
 
           <Section style={{ padding: '0 40px' }}>
-            <Section style={{ backgroundColor: EMERALD_LIGHT, padding: '16px 20px', borderRadius: '8px', marginBottom: '10px' }}>
+            <Section style={{ backgroundColor: EMERALD_LIGHT, padding: '16px 20px', marginBottom: '10px', borderLeft: `3px solid ${EMERALD}` }}>
               <Row>
                 <Column style={{ width: '28px', verticalAlign: 'middle' }}>
                   <Text style={{ color: EMERALD, fontSize: '18px', fontWeight: 'bold', margin: 0 }}>✓</Text>
@@ -87,7 +87,7 @@ export default function CareerWealthWinBack() {
           </Section>
 
           <Section style={{ padding: '0 40px' }}>
-            <Section style={{ backgroundColor: EMERALD_LIGHT, padding: '16px 20px', borderRadius: '8px', marginBottom: '10px' }}>
+            <Section style={{ backgroundColor: EMERALD_LIGHT, padding: '16px 20px', marginBottom: '10px', borderLeft: `3px solid ${EMERALD}` }}>
               <Row>
                 <Column style={{ width: '28px', verticalAlign: 'middle' }}>
                   <Text style={{ color: EMERALD, fontSize: '18px', fontWeight: 'bold', margin: 0 }}>✓</Text>
@@ -101,7 +101,7 @@ export default function CareerWealthWinBack() {
           </Section>
 
           <Section style={{ padding: '0 40px 28px' }}>
-            <Section style={{ backgroundColor: EMERALD_LIGHT, padding: '16px 20px', borderRadius: '8px' }}>
+            <Section style={{ backgroundColor: EMERALD_LIGHT, padding: '16px 20px', borderLeft: `3px solid ${EMERALD}` }}>
               <Row>
                 <Column style={{ width: '28px', verticalAlign: 'middle' }}>
                   <Text style={{ color: EMERALD, fontSize: '18px', fontWeight: 'bold', margin: 0 }}>✓</Text>
@@ -116,23 +116,23 @@ export default function CareerWealthWinBack() {
 
           {/* CTA #2 */}
           <Section style={{ padding: '0 40px 28px', textAlign: 'center' }}>
-            <Button href="https://www.astroved.com/astro-services/career-astrology-report"
-              style={{ backgroundColor: WHITE, color: EMERALD, fontWeight: 'bold', fontSize: '15px', padding: '13px 36px', textDecoration: 'none', display: 'inline-block', border: `2px solid ${EMERALD}`, borderRadius: '8px' }}>
+            <Button href="https://www.astroved.com/reports/yearly-horoscope-predictions?promo=SL_horoscope_predictions"
+              style={{ backgroundColor: WHITE, color: EMERALD, fontWeight: 'bold', fontSize: '15px', padding: '13px 36px', textDecoration: 'none', display: 'inline-block', border: `2px solid ${EMERALD}` }}>
               Unlock My Career Window
             </Button>
           </Section>
 
           {/* UNLOCK BOX */}
           <Section style={{ padding: '16px 40px 32px' }}>
-            <Section style={{ backgroundColor: EMERALD_LIGHT, borderRadius: '10px', padding: '28px 28px', borderLeft: `4px solid ${EMERALD}` }}>
+            <Section style={{ backgroundColor: EMERALD_LIGHT, padding: '28px 28px', borderLeft: `4px solid ${EMERALD}` }}>
               <Text style={{ color: EMERALD, fontSize: '10px', fontWeight: 'bold', letterSpacing: '2.5px', textTransform: 'uppercase', margin: '0 0 10px 0' }}>
                 🔒 UNLOCK YOUR READING
               </Text>
               <Text style={{ color: DARK, fontSize: '16px', margin: '0 0 24px 0', lineHeight: '1.5', fontStyle: 'italic' }}>
                 &quot;Jupiter enters your 2nd house of wealth on Nov 15 — here&apos;s exactly what it opens up for you.&quot;
               </Text>
-              <Button href="https://www.astroved.com/astro-services/career-astrology-report"
-                style={{ backgroundColor: EMERALD, color: WHITE, fontWeight: 'bold', fontSize: '14px', padding: '12px 28px', textDecoration: 'none', display: 'inline-block', borderRadius: '8px' }}>
+              <Button href="https://www.astroved.com/reports/yearly-horoscope-predictions?promo=SL_horoscope_predictions"
+                style={{ backgroundColor: EMERALD, color: WHITE, fontWeight: 'bold', fontSize: '14px', padding: '12px 28px', textDecoration: 'none', display: 'inline-block' }}>
                 Claim My Career Report
               </Button>
             </Section>
@@ -140,15 +140,15 @@ export default function CareerWealthWinBack() {
 
           {/* DISCOUNT BADGE */}
           <Section style={{ padding: '0 40px 20px', textAlign: 'center' }}>
-            <Text style={{ color: WHITE, fontSize: '12px', fontWeight: 'bold', letterSpacing: '1px', backgroundColor: EMERALD_MID, display: 'inline-block', padding: '7px 22px', borderRadius: '999px', margin: 0 }}>
+            <Text style={{ color: WHITE, fontSize: '12px', fontWeight: 'bold', letterSpacing: '1px', backgroundColor: EMERALD_MID, display: 'inline-block', padding: '7px 22px', margin: 0 }}>
               ⟲ FLAT 25% OFF Today ⟲
             </Text>
           </Section>
 
           {/* CTA #3 */}
           <Section style={{ padding: '0 40px 16px', textAlign: 'center' }}>
-            <Button href="https://www.astroved.com/astro-services/career-astrology-report"
-              style={{ backgroundColor: EMERALD, color: WHITE, fontWeight: 'bold', fontSize: '16px', padding: '16px 48px', textDecoration: 'none', display: 'inline-block', borderRadius: '8px' }}>
+            <Button href="https://www.astroved.com/reports/yearly-horoscope-predictions?promo=SL_horoscope_predictions"
+              style={{ backgroundColor: EMERALD, color: WHITE, fontWeight: 'bold', fontSize: '16px', padding: '16px 48px', textDecoration: 'none', display: 'inline-block' }}>
               Get My Reading Now
             </Button>
           </Section>
@@ -156,7 +156,7 @@ export default function CareerWealthWinBack() {
           <Section style={{ padding: '8px 40px 24px', textAlign: 'center' }}>
             <Text style={{ color: GREY, fontSize: '12px', margin: 0 }}>
               Delivered in 72 hours · PDF on email ·{' '}
-              <Link href="https://www.astroved.com/astro-services/career-astrology-report" style={{ color: GREY, textDecoration: 'underline' }}>See details</Link>
+              <Link href="https://www.astroved.com/reports/yearly-horoscope-predictions?promo=SL_horoscope_predictions" style={{ color: GREY, textDecoration: 'underline' }}>See details</Link>
             </Text>
           </Section>
 
@@ -165,13 +165,13 @@ export default function CareerWealthWinBack() {
           {/* P.S. */}
           <Section style={{ padding: '24px 40px' }}>
             <Text style={{ color: GREY, fontSize: '13px', margin: 0, lineHeight: '1.6' }}>
-              P.S. This window is open for 3 more days. <Link href="https://www.astroved.com/astro-services/career-astrology-report" style={{ color: EMERALD, textDecoration: 'underline' }}>See what it means for you here.</Link>
+              P.S. This window is open for 3 more days. <Link href="https://www.astroved.com/reports/yearly-horoscope-predictions?promo=SL_horoscope_predictions" style={{ color: EMERALD, textDecoration: 'underline' }}>See what it means for you here.</Link>
             </Text>
           </Section>
 
           {/* REMEDY UPSELL */}
           <Section style={{ padding: '0 32px 32px' }}>
-            <Section style={{ backgroundColor: WHITE, padding: '24px', borderRadius: '8px', border: `1px solid ${DIVIDER}`, borderTop: `3px solid ${EMERALD}` }}>
+            <Section style={{ backgroundColor: WHITE, padding: '24px', border: `1px solid ${DIVIDER}`, borderTop: `3px solid ${EMERALD}` }}>
               <Text style={{ color: CHARCOAL, fontSize: '14px', fontWeight: 'bold', margin: '0 0 8px 0' }}>
                 Recommended Remedy: Lakshmi Kubera Homa
               </Text>
@@ -179,8 +179,8 @@ export default function CareerWealthWinBack() {
                 Enhance career prospects and remove workplace negativity.
               </Text>
               <Button
-                href="https://www.astroved.com/astro-services/career-astrology-report"
-                style={{ backgroundColor: WHITE, color: EMERALD, fontWeight: 'bold', fontSize: '14px', fontFamily: fontSans, padding: '10px 24px', textDecoration: 'none', display: 'inline-block', borderRadius: '8px', border: `1px solid ${EMERALD}` }}
+                href="https://www.astroved.com/reports/yearly-horoscope-predictions?promo=SL_horoscope_predictions"
+                style={{ backgroundColor: WHITE, color: EMERALD, fontWeight: 'bold', fontSize: '14px', fontFamily: fontSans, padding: '10px 24px', textDecoration: 'none', display: 'inline-block', border: `1px solid ${EMERALD}` }}
               >
                 Book Lakshmi Kubera Homa
               </Button>

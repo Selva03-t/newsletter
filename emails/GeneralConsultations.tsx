@@ -72,7 +72,7 @@ export default function GeneralConsultations() {
           {/* CTA #1 — discovery language */}
           <Section style={{ padding: '24px 40px', textAlign: 'center' }}>
             <Button
-              href="https://www.astroved.com/astro-services/vedic-astrology-report"
+              href="https://www.astroved.com/reports/yearly-horoscope-predictions?promo=SL_horoscope_predictions"
               style={{ backgroundColor: TERRA, color: WHITE, fontWeight: 'bold', fontSize: '15px', fontFamily: fontSans, padding: '14px 36px', textDecoration: 'none', display: 'inline-block', borderRadius: '6px' }}
             >
               Map My Current Life Phase
@@ -142,7 +142,7 @@ export default function GeneralConsultations() {
           {/* CTA #2 — curiosity-driven */}
           <Section style={{ padding: '0 40px 28px', textAlign: 'center' }}>
             <Button
-              href="https://www.astroved.com/astro-services/vedic-astrology-report"
+              href="https://www.astroved.com/reports/yearly-horoscope-predictions?promo=SL_horoscope_predictions"
               style={{ backgroundColor: WHITE, color: TERRA_DEEP, fontWeight: 'bold', fontSize: '15px', fontFamily: fontSans, padding: '13px 36px', textDecoration: 'none', display: 'inline-block', border: `2px solid ${TERRA}`, borderRadius: '6px' }}
             >
               Review My Planetary Periods
@@ -156,7 +156,7 @@ export default function GeneralConsultations() {
 
           {/* UNLOCK — terracotta tinted card, discovery framing (not fear) */}
           <Section style={{ padding: '28px 40px' }}>
-            <Section style={{ backgroundColor: TERRA_TINT, borderRadius: '8px', padding: '28px 28px', borderTop: `3px solid ${TERRA}` }}>
+            <Section style={{ backgroundColor: TERRA_TINT, padding: '28px 28px', borderTop: `3px solid ${TERRA}` }}>
               <Text style={{ color: TERRA, fontSize: '10px', fontWeight: 'bold', letterSpacing: '2.5px', textTransform: 'uppercase', fontFamily: fontSans, margin: '0 0 10px 0', textAlign: 'center' }}>
                 🔒 SOMETHING INTERESTING IN YOUR CHART
               </Text>
@@ -168,7 +168,7 @@ export default function GeneralConsultations() {
               </Text>
               <Section style={{ textAlign: 'center' }}>
                 <Button
-                  href="https://www.astroved.com/astro-services/vedic-astrology-report"
+                  href="https://www.astroved.com/reports/yearly-horoscope-predictions?promo=SL_horoscope_predictions"
                   style={{ backgroundColor: TERRA, color: WHITE, fontWeight: 'bold', fontSize: '14px', fontFamily: fontSans, padding: '12px 28px', textDecoration: 'none', display: 'inline-block', borderRadius: '6px' }}
                 >
                   Unlock Personal Guidance
@@ -179,7 +179,7 @@ export default function GeneralConsultations() {
 
           {/* DISCOUNT BADGE — new member framing */}
           <Section style={{ padding: '0 40px 20px', textAlign: 'center' }}>
-            <Text style={{ color: TERRA_DEEP, fontSize: '12px', fontWeight: 'bold', letterSpacing: '0.5px', fontFamily: fontSans, border: `1.5px solid ${TERRA}`, display: 'inline-block', padding: '7px 22px', borderRadius: '6px', margin: 0, backgroundColor: TERRA_LIGHT }}>
+            <Text style={{ color: TERRA_DEEP, fontSize: '12px', fontWeight: 'bold', letterSpacing: '0.5px', fontFamily: fontSans, border: `1.5px solid ${TERRA}`, display: 'inline-block', padding: '7px 22px', margin: 0, backgroundColor: TERRA_LIGHT }}>
               🎁 Welcome Offer: 25% Off Your First Reading
             </Text>
           </Section>
@@ -187,7 +187,7 @@ export default function GeneralConsultations() {
           {/* CTA #3 */}
           <Section style={{ padding: '0 40px 16px', textAlign: 'center' }}>
             <Button
-              href="https://www.astroved.com/astro-services/vedic-astrology-report"
+              href="https://www.astroved.com/reports/yearly-horoscope-predictions?promo=SL_horoscope_predictions"
               style={{ backgroundColor: TERRA, color: WHITE, fontWeight: 'bold', fontSize: '15px', fontFamily: fontSans, padding: '15px 44px', textDecoration: 'none', display: 'inline-block', borderRadius: '6px' }}
             >
               See My Full Vedic Blueprint
@@ -198,7 +198,7 @@ export default function GeneralConsultations() {
           <Section style={{ padding: '8px 40px 28px', textAlign: 'center' }}>
             <Text style={{ color: GREY, fontSize: '12px', fontFamily: fontSans, margin: 0 }}>
               Delivered in 72 hours · PDF on email ·{' '}
-              <Link href="https://www.astroved.com/astro-services/vedic-astrology-report" style={{ color: GREY, textDecoration: 'underline' }}>See details</Link>
+              <Link href="https://www.astroved.com/reports/yearly-horoscope-predictions?promo=SL_horoscope_predictions" style={{ color: GREY, textDecoration: 'underline' }}>See details</Link>
             </Text>
           </Section>
 
@@ -211,7 +211,7 @@ export default function GeneralConsultations() {
           <Section style={{ padding: '24px 40px' }}>
             <Text style={{ color: GREY, fontSize: '13px', fontFamily: fontSerif, fontStyle: 'italic', margin: 0, lineHeight: '1.7' }}>
               P.S. This is just the beginning — as you use AstroVed, we&apos;ll keep helping you understand what&apos;s ahead. Your birth chart holds far more than one reading can cover. Start here, and we&apos;ll guide you through the rest.{' '}
-              <Link href="https://www.astroved.com/astro-services/vedic-astrology-report" style={{ color: TERRA, textDecoration: 'underline' }}>See your first reading.</Link>
+              <Link href="https://www.astroved.com/reports/yearly-horoscope-predictions?promo=SL_horoscope_predictions" style={{ color: TERRA, textDecoration: 'underline' }}>See your first reading.</Link>
             </Text>
           </Section>
 

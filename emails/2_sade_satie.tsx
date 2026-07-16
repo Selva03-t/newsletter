@@ -39,7 +39,7 @@ export default function SadeSatiWinBack() {
 
           {/* ORNAMENTAL DOUBLE RULE */}
           <Section style={{ padding: '0 40px 16px', textAlign: 'center' }}>
-            
+            &nbsp;
           </Section>
 
           {/* HEADLINE */}
@@ -58,8 +58,8 @@ export default function SadeSatiWinBack() {
           {/* CTA #1 */}
           <Section style={{ padding: '0 40px 32px', textAlign: 'center' }}>
             <Button
-              href="https://www.astroved.com/astro-services/sade-sati-report"
-              style={{ backgroundColor: VERMILLION, color: WHITE, fontWeight: 'bold', fontSize: '15px', fontFamily: fontSans, padding: '14px 36px', textDecoration: 'none', display: 'inline-block', borderRadius: '4px', letterSpacing: '0.5px' }}
+              href="https://www.astroved.com/reports/yearly-horoscope-predictions?promo=SL_horoscope_predictions"
+              style={{ backgroundColor: VERMILLION, color: WHITE, fontWeight: 'bold', fontSize: '15px', fontFamily: fontSans, padding: '14px 36px', textDecoration: 'none', display: 'inline-block', letterSpacing: '0.5px' }}
             >
               Open My Reading
             </Button>
@@ -81,7 +81,7 @@ export default function SadeSatiWinBack() {
               ◆ WHAT THIS REVEALS
             </Text>
             <Text style={{ color: BURGUNDY, fontSize: '16px', fontWeight: 'bold', margin: '0 0 20px 0', textAlign: 'center' }}>
-             
+              &nbsp;
             </Text>
 
             <Section style={{ borderTop: `1px solid ${HAIRLINE}`, padding: '16px 0' }}>
@@ -124,8 +124,8 @@ export default function SadeSatiWinBack() {
           {/* CTA #2 */}
           <Section style={{ padding: '0 40px 32px', textAlign: 'center' }}>
             <Button
-              href="https://www.astroved.com/astro-services/sade-sati-report"
-              style={{ backgroundColor: WHITE, color: VERMILLION, fontWeight: 'bold', fontSize: '15px', fontFamily: fontSans, padding: '14px 36px', textDecoration: 'none', display: 'inline-block', borderRadius: '4px', border: `2px solid ${VERMILLION}` }}
+              href="https://www.astroved.com/reports/yearly-horoscope-predictions?promo=SL_horoscope_predictions"
+              style={{ backgroundColor: WHITE, color: VERMILLION, fontWeight: 'bold', fontSize: '15px', fontFamily: fontSans, padding: '14px 36px', textDecoration: 'none', display: 'inline-block', border: `2px solid ${VERMILLION}` }}
             >
               Show Me Where I Stand
             </Button>
@@ -133,7 +133,7 @@ export default function SadeSatiWinBack() {
 
           {/* UNLOCK BOX & DISCOUNT */}
           <Section style={{ padding: '8px 32px 32px' }}>
-            <Section style={{ backgroundColor: BURGUNDY, padding: '32px 24px', borderRadius: '6px', textAlign: 'center' }}>
+            <Section style={{ backgroundColor: BURGUNDY, padding: '32px 24px', textAlign: 'center' }}>
               <Text style={{ color: GOLD, fontSize: '11px', fontWeight: 'bold', letterSpacing: '2px', textTransform: 'uppercase', fontFamily: fontSans, margin: '0 0 12px 0' }}>
                 🔒 UNLOCK YOUR READING
               </Text>
@@ -142,8 +142,8 @@ export default function SadeSatiWinBack() {
               </Text>
               <Section>
                 <Button
-                  href="https://www.astroved.com/astro-services/sade-sati-report"
-                  style={{ backgroundColor: GOLD, color: BURGUNDY, fontWeight: 'bold', fontSize: '15px', fontFamily: fontSans, padding: '14px 32px', textDecoration: 'none', display: 'inline-block', borderRadius: '4px' }}
+                  href="https://www.astroved.com/reports/yearly-horoscope-predictions?promo=SL_horoscope_predictions"
+                  style={{ backgroundColor: GOLD, color: BURGUNDY, fontWeight: 'bold', fontSize: '15px', fontFamily: fontSans, padding: '14px 32px', textDecoration: 'none', display: 'inline-block' }}
                 >
                   Unlock My Sade Sati Reading
                 </Button>
@@ -153,7 +153,7 @@ export default function SadeSatiWinBack() {
 
           {/* DISCOUNT BADGE */}
           <Section style={{ padding: '0 40px 24px', textAlign: 'center' }}>
-            <Text style={{ color: SAFFRON, fontSize: '12px', fontWeight: 'bold', letterSpacing: '1px', fontFamily: fontSans, border: `1px solid ${GOLD}`, display: 'inline-block', padding: '6px 20px', borderRadius: '4px', margin: 0, backgroundColor: GOLD_LIGHT }}>
+            <Text style={{ color: SAFFRON, fontSize: '12px', fontWeight: 'bold', letterSpacing: '1px', fontFamily: fontSans, border: `1px solid ${GOLD}`, display: 'inline-block', padding: '6px 20px', margin: 0, backgroundColor: GOLD_LIGHT }}>
               ⟲ FLAT 25% OFF Today ⟲
             </Text>
           </Section>
@@ -161,8 +161,8 @@ export default function SadeSatiWinBack() {
           {/* CTA #3 */}
           <Section style={{ padding: '0 40px 16px', textAlign: 'center' }}>
             <Button
-              href="https://www.astroved.com/astro-services/sade-sati-report"
-              style={{ backgroundColor: VERMILLION, color: WHITE, fontWeight: 'bold', fontSize: '15px', fontFamily: fontSans, padding: '14px 36px', textDecoration: 'none', display: 'inline-block', borderRadius: '4px' }}
+              href="https://www.astroved.com/reports/yearly-horoscope-predictions?promo=SL_horoscope_predictions"
+              style={{ backgroundColor: VERMILLION, color: WHITE, fontWeight: 'bold', fontSize: '15px', fontFamily: fontSans, padding: '14px 36px', textDecoration: 'none', display: 'inline-block' }}
             >
               Get My Reading Now
             </Button>
@@ -171,7 +171,7 @@ export default function SadeSatiWinBack() {
           {/* REASSURANCE */}
           <Section style={{ padding: '8px 40px 24px', textAlign: 'center' }}>
             <Text style={{ color: GREY, fontSize: '12px', fontFamily: fontSans, margin: 0 }}>
-              Delivered in 72 hours · PDF on email · <Link href="https://www.astroved.com/astro-services/sade-sati-report" style={{ color: GREY, textDecoration: 'underline' }}>See details</Link>
+              Delivered in 72 hours · PDF on email · <Link href="https://www.astroved.com/reports/yearly-horoscope-predictions?promo=SL_horoscope_predictions" style={{ color: GREY, textDecoration: 'underline' }}>See details</Link>
             </Text>
           </Section>
 
@@ -182,13 +182,13 @@ export default function SadeSatiWinBack() {
           {/* P.S. */}
           <Section style={{ padding: '24px 40px 24px' }}>
             <Text style={{ color: GREY, fontSize: '13px', margin: 0, lineHeight: '1.6' }}>
-              P.S. Only 3 days left before Saturn shifts position in your chart. <Link href="https://www.astroved.com/astro-services/sade-sati-report" style={{ color: VERMILLION, textDecoration: 'underline' }}>Open your reading here.</Link>
+              P.S. Only 3 days left before Saturn shifts position in your chart. <Link href="https://www.astroved.com/reports/yearly-horoscope-predictions?promo=SL_horoscope_predictions" style={{ color: VERMILLION, textDecoration: 'underline' }}>Open your reading here.</Link>
             </Text>
           </Section>
 
           {/* REMEDY UPSELL */}
           <Section style={{ padding: '0 32px 32px' }}>
-            <Section style={{ backgroundColor: GOLD_LIGHT, padding: '24px', borderRadius: '6px', border: `1px solid ${HAIRLINE}`, borderTop: `3px solid ${SAFFRON}` }}>
+            <Section style={{ backgroundColor: GOLD_LIGHT, padding: '24px', border: `1px solid ${HAIRLINE}`, borderTop: `3px solid ${SAFFRON}` }}>
               <Text style={{ color: BURGUNDY, fontSize: '14px', fontWeight: 'bold', margin: '0 0 8px 0' }}>
                 Recommended Remedy: Shani Shanti Pooja
               </Text>
@@ -196,8 +196,8 @@ export default function SadeSatiWinBack() {
                 Minimize Saturn&apos;s negative impact and restore steadiness during your transit.
               </Text>
               <Button
-                href="https://www.astroved.com/astro-services/sade-sati-report"
-                style={{ backgroundColor: WHITE, color: BURGUNDY, fontWeight: 'bold', fontSize: '14px', fontFamily: fontSans, padding: '10px 24px', textDecoration: 'none', display: 'inline-block', borderRadius: '4px', border: `1px solid ${BURGUNDY}` }}
+                href="https://www.astroved.com/reports/yearly-horoscope-predictions?promo=SL_horoscope_predictions"
+                style={{ backgroundColor: WHITE, color: BURGUNDY, fontWeight: 'bold', fontSize: '14px', fontFamily: fontSans, padding: '10px 24px', textDecoration: 'none', display: 'inline-block', border: `1px solid ${BURGUNDY}` }}
               >
                 Book Shani Shanti Pooja
               </Button>

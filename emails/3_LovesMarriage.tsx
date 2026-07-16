@@ -59,7 +59,7 @@ export default function LovesMarriage() {
           {/* CTA #1 */}
           <Section style={{ padding: '0 40px 32px', textAlign: 'center' }}>
             <Button
-              href="https://www.astroved.com/astro-services/love-astrology-report"
+              href="https://www.astroved.com/reports/yearly-horoscope-predictions?promo=SL_horoscope_predictions"
               style={{ backgroundColor: AMBER, color: WHITE, fontWeight: 'bold', fontSize: '15px', padding: '14px 40px', textDecoration: 'none', display: 'inline-block', borderRadius: '999px' }}
             >
               Check My Relationship Timing
@@ -75,7 +75,7 @@ export default function LovesMarriage() {
 
           {/* Card 1 — floating white card, amber top border */}
           <Section style={{ padding: '0 32px 12px' }}>
-            <Section style={{ backgroundColor: WHITE, borderRadius: '10px', padding: '18px 20px', borderTop: `3px solid ${AMBER}` }}>
+            <Section style={{ backgroundColor: WHITE, padding: '18px 20px', borderTop: `3px solid ${AMBER}` }}>
               <Row>
                 <Column style={{ width: '28px', verticalAlign: 'top' }}>
                   <Text style={{ color: AMBER, fontSize: '18px', margin: 0, lineHeight: '1.3' }}>★</Text>
@@ -90,7 +90,7 @@ export default function LovesMarriage() {
 
           {/* Card 2 */}
           <Section style={{ padding: '0 32px 12px' }}>
-            <Section style={{ backgroundColor: WHITE, borderRadius: '10px', padding: '18px 20px', borderTop: `3px solid ${CORAL}` }}>
+            <Section style={{ backgroundColor: WHITE, padding: '18px 20px', borderTop: `3px solid ${CORAL}` }}>
               <Row>
                 <Column style={{ width: '28px', verticalAlign: 'top' }}>
                   <Text style={{ color: CORAL, fontSize: '18px', margin: 0, lineHeight: '1.3' }}>★</Text>
@@ -105,7 +105,7 @@ export default function LovesMarriage() {
 
           {/* Card 3 */}
           <Section style={{ padding: '0 32px 24px' }}>
-            <Section style={{ backgroundColor: WHITE, borderRadius: '10px', padding: '18px 20px', borderTop: `3px solid ${AMBER_DEEP}` }}>
+            <Section style={{ backgroundColor: WHITE, padding: '18px 20px', borderTop: `3px solid ${AMBER_DEEP}` }}>
               <Row>
                 <Column style={{ width: '28px', verticalAlign: 'top' }}>
                   <Text style={{ color: AMBER_DEEP, fontSize: '18px', margin: 0, lineHeight: '1.3' }}>★</Text>
@@ -121,7 +121,7 @@ export default function LovesMarriage() {
           {/* CTA #2 */}
           <Section style={{ padding: '0 40px 32px', textAlign: 'center' }}>
             <Button
-              href="https://www.astroved.com/astro-services/love-astrology-report"
+              href="https://www.astroved.com/reports/yearly-horoscope-predictions?promo=SL_horoscope_predictions"
               style={{ backgroundColor: WHITE, color: AMBER_DEEP, fontWeight: 'bold', fontSize: '15px', padding: '13px 36px', textDecoration: 'none', display: 'inline-block', border: `2px solid ${AMBER}`, borderRadius: '999px' }}
             >
               See My Marriage Prospects
@@ -130,7 +130,7 @@ export default function LovesMarriage() {
 
           {/* UNLOCK — amber-tinted card, recurring-safe monthly framing */}
           <Section style={{ padding: '0 32px 28px' }}>
-            <Section style={{ backgroundColor: AMBER_TINT, borderRadius: '12px', padding: '28px 28px', textAlign: 'center' }}>
+            <Section style={{ backgroundColor: AMBER_TINT, padding: '28px 28px', textAlign: 'center' }}>
               <Text style={{ color: AMBER_DEEP, fontSize: '10px', fontWeight: 'bold', letterSpacing: '2.5px', textTransform: 'uppercase', margin: '0 0 10px 0' }}>
                 🔒 THIS MONTH&apos;S RELATIONSHIP SHIFT
               </Text>
@@ -141,7 +141,7 @@ export default function LovesMarriage() {
                 Each month, Venus&apos;s position directly shapes the emotional tone of your relationships and romantic opportunities. This month&apos;s shift into Aries creates a specific pattern in your 7th house — your reading explains what that means for you personally.
               </Text>
               <Button
-                href="https://www.astroved.com/astro-services/love-astrology-report"
+                href="https://www.astroved.com/reports/yearly-horoscope-predictions?promo=SL_horoscope_predictions"
                 style={{ backgroundColor: AMBER, color: WHITE, fontWeight: 'bold', fontSize: '14px', padding: '12px 28px', textDecoration: 'none', display: 'inline-block', borderRadius: '999px' }}
               >
                 Unlock My Romance Forecast
@@ -151,7 +151,7 @@ export default function LovesMarriage() {
 
           {/* DISCOUNT BADGE — amber pill */}
           <Section style={{ padding: '0 40px 20px', textAlign: 'center' }}>
-            <Text style={{ color: WHITE, fontSize: '12px', fontWeight: 'bold', letterSpacing: '0.5px', backgroundColor: AMBER_DEEP, display: 'inline-block', padding: '7px 22px', borderRadius: '999px', margin: 0 }}>
+            <Text style={{ color: WHITE, fontSize: '12px', fontWeight: 'bold', letterSpacing: '0.5px', backgroundColor: AMBER_DEEP, display: 'inline-block', padding: '7px 22px', margin: 0 }}>
               ⟲ FLAT 25% OFF Today ⟲
             </Text>
           </Section>
@@ -159,7 +159,7 @@ export default function LovesMarriage() {
           {/* CTA #3 */}
           <Section style={{ padding: '0 40px 16px', textAlign: 'center' }}>
             <Button
-              href="https://www.astroved.com/astro-services/love-astrology-report"
+              href="https://www.astroved.com/reports/yearly-horoscope-predictions?promo=SL_horoscope_predictions"
               style={{ backgroundColor: AMBER, color: WHITE, fontWeight: 'bold', fontSize: '16px', padding: '16px 48px', textDecoration: 'none', display: 'inline-block', borderRadius: '999px' }}
             >
               Reveal My Venus Transits
@@ -170,7 +170,7 @@ export default function LovesMarriage() {
           <Section style={{ padding: '8px 40px 28px', textAlign: 'center' }}>
             <Text style={{ color: GREY, fontSize: '12px', margin: 0 }}>
               Delivered in 72 hours · PDF on email ·{' '}
-              <Link href="https://www.astroved.com/astro-services/love-astrology-report" style={{ color: GREY, textDecoration: 'underline' }}>See details</Link>
+              <Link href="https://www.astroved.com/reports/yearly-horoscope-predictions?promo=SL_horoscope_predictions" style={{ color: GREY, textDecoration: 'underline' }}>See details</Link>
             </Text>
           </Section>
 
@@ -178,7 +178,7 @@ export default function LovesMarriage() {
           <Section style={{ padding: '0 48px 32px', textAlign: 'center' }}>
             <Text style={{ color: GREY, fontSize: '13px', fontStyle: 'italic', margin: 0, lineHeight: '1.8' }}>
               P.S. Every month brings a new planetary picture for your relationships — this one is worth understanding before it passes.{' '}
-              <Link href="https://www.astroved.com/astro-services/love-astrology-report" style={{ color: AMBER_DEEP, textDecoration: 'underline' }}>Open your reading here.</Link>
+              <Link href="https://www.astroved.com/reports/yearly-horoscope-predictions?promo=SL_horoscope_predictions" style={{ color: AMBER_DEEP, textDecoration: 'underline' }}>Open your reading here.</Link>
             </Text>
           </Section>
 

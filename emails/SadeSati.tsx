@@ -58,7 +58,7 @@ export default function SadeSati() {
           {/* CTA #1 */}
           <Section style={{ padding: '0 40px 32px', textAlign: 'center' }}>
             <Button
-              href="https://www.astroved.com/astro-services/sade-sati-report"
+              href="https://www.astroved.com/reports/yearly-horoscope-predictions?promo=SL_horoscope_predictions"
               style={{ backgroundColor: PURPLE_BRIGHT, color: WHITE, fontWeight: 'bold', fontSize: '15px', padding: '14px 36px', textDecoration: 'none', display: 'inline-block', borderRadius: '6px' }}
             >
               Open My Reading
@@ -67,7 +67,7 @@ export default function SadeSati() {
 
           {/* WHITE REVEAL CARD */}
           <Section style={{ padding: '0 32px 24px' }}>
-            <Section style={{ backgroundColor: WHITE, borderRadius: '8px', padding: '28px 28px', border: `1px solid #D8D0F0` }}>
+            <Section style={{ backgroundColor: WHITE, padding: '28px 28px', border: `1px solid #D8D0F0` }}>
               <Text style={{ color: PURPLE_BRIGHT, fontSize: '10px', fontWeight: 'bold', letterSpacing: '2.5px', textTransform: 'uppercase', margin: '0 0 8px 0' }}>
                 ◆ WHAT THIS REVEALS
               </Text>
@@ -119,7 +119,7 @@ export default function SadeSati() {
           {/* CTA #2 */}
           <Section style={{ padding: '0 40px 28px', textAlign: 'center' }}>
             <Button
-              href="https://www.astroved.com/astro-services/sade-sati-report"
+              href="https://www.astroved.com/reports/yearly-horoscope-predictions?promo=SL_horoscope_predictions"
               style={{ backgroundColor: PURPLE_BRIGHT, color: WHITE, fontWeight: 'bold', fontSize: '15px', padding: '14px 36px', textDecoration: 'none', display: 'inline-block', borderRadius: '6px' }}
             >
               Show Me My Reading
@@ -128,7 +128,7 @@ export default function SadeSati() {
 
           {/* DARK UNLOCK BOX — only dark fill in this template */}
           <Section style={{ padding: '0 32px 28px' }}>
-            <Section style={{ backgroundColor: PURPLE_DARK, borderRadius: '8px', padding: '28px 28px' }}>
+            <Section style={{ backgroundColor: PURPLE_DARK, padding: '28px 28px' }}>
               <Text style={{ color: GOLD, fontSize: '10px', fontWeight: 'bold', letterSpacing: '2.5px', textTransform: 'uppercase', margin: '0 0 10px 0', textAlign: 'center' }}>
                 🔒 UNLOCK YOUR READING
               </Text>
@@ -137,7 +137,7 @@ export default function SadeSati() {
               </Text>
               <Section style={{ textAlign: 'center' }}>
                 <Button
-                  href="https://www.astroved.com/astro-services/sade-sati-report"
+                  href="https://www.astroved.com/reports/yearly-horoscope-predictions?promo=SL_horoscope_predictions"
                   style={{ backgroundColor: 'transparent', color: GOLD, fontWeight: 'bold', fontSize: '14px', padding: '11px 28px', textDecoration: 'none', display: 'inline-block', borderRadius: '4px', border: `1px solid ${GOLD}` }}
                 >
                   Unlock Reading
@@ -148,7 +148,7 @@ export default function SadeSati() {
 
           {/* DISCOUNT BADGE — white pill, gold border */}
           <Section style={{ padding: '0 40px 20px', textAlign: 'center' }}>
-            <Text style={{ color: GOLD, fontSize: '12px', fontWeight: 'bold', letterSpacing: '1.5px', textTransform: 'uppercase', backgroundColor: WHITE, border: `1px solid ${GOLD}`, display: 'inline-block', padding: '6px 20px', borderRadius: '20px', margin: 0 }}>
+            <Text style={{ color: GOLD, fontSize: '12px', fontWeight: 'bold', letterSpacing: '1.5px', textTransform: 'uppercase', backgroundColor: WHITE, border: `1px solid ${GOLD}`, display: 'inline-block', padding: '6px 20px', margin: 0 }}>
               ⟲ FLAT 25% OFF Today ⟲
             </Text>
           </Section>
@@ -156,7 +156,7 @@ export default function SadeSati() {
           {/* CTA #3 */}
           <Section style={{ padding: '0 40px 16px', textAlign: 'center' }}>
             <Button
-              href="https://www.astroved.com/astro-services/sade-sati-report"
+              href="https://www.astroved.com/reports/yearly-horoscope-predictions?promo=SL_horoscope_predictions"
               style={{ backgroundColor: PURPLE_BRIGHT, color: WHITE, fontWeight: 'bold', fontSize: '16px', padding: '16px 44px', textDecoration: 'none', display: 'inline-block', borderRadius: '6px' }}
             >
               Get My Reading Now
@@ -167,7 +167,7 @@ export default function SadeSati() {
           <Section style={{ padding: '8px 40px 24px', textAlign: 'center' }}>
             <Text style={{ color: GREY, fontSize: '12px', margin: 0 }}>
               Delivered in 72 hours · PDF on email ·{' '}
-              <Link href="https://www.astroved.com/astro-services/sade-sati-report" style={{ color: GREY, textDecoration: 'underline' }}>See details</Link>
+              <Link href="https://www.astroved.com/reports/yearly-horoscope-predictions?promo=SL_horoscope_predictions" style={{ color: GREY, textDecoration: 'underline' }}>See details</Link>
             </Text>
           </Section>
 
@@ -177,7 +177,7 @@ export default function SadeSati() {
           <Section style={{ padding: '20px 40px' }}>
             <Text style={{ color: GREY, fontSize: '13px', fontStyle: 'italic', margin: 0, lineHeight: '1.6' }}>
               P.S. Only 3 days left before Saturn changes position on Nov 15. This affects your chart directly.{' '}
-              <Link href="https://www.astroved.com/astro-services/sade-sati-report" style={{ color: PURPLE_BRIGHT, textDecoration: 'underline' }}>Open your reading here.</Link>
+              <Link href="https://www.astroved.com/reports/yearly-horoscope-predictions?promo=SL_horoscope_predictions" style={{ color: PURPLE_BRIGHT, textDecoration: 'underline' }}>Open your reading here.</Link>
             </Text>
           </Section>
 

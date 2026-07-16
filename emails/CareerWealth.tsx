@@ -38,7 +38,6 @@ export default function CareerWealth() {
                 backgroundColor: AMBERLIGHT,
                 display: 'inline-block',
                 padding: '5px 14px',
-                borderRadius: '2px',
                 margin: 0,
               }}
             >
@@ -83,7 +82,7 @@ export default function CareerWealth() {
           {/* CTA #1 — charcoal fill, white text (primary) */}
           <Section style={{ padding: '0 40px 32px' }}>
             <Button
-              href="https://www.astroved.com/astro-services/career-astrology-report"
+              href="https://www.astroved.com/reports/yearly-horoscope-predictions?promo=SL_horoscope_predictions"
               style={{
                 backgroundColor: CHARCOAL,
                 color: WHITE,
@@ -169,7 +168,7 @@ export default function CareerWealth() {
           {/* CTA #2 — amber fill, charcoal text (secondary) */}
           <Section style={{ padding: '0 40px 32px' }}>
             <Button
-              href="https://www.astroved.com/astro-services/career-astrology-report"
+              href="https://www.astroved.com/reports/yearly-horoscope-predictions?promo=SL_horoscope_predictions"
               style={{
                 backgroundColor: AMBER,
                 color: CHARCOAL,
@@ -222,7 +221,7 @@ export default function CareerWealth() {
                 This transit opens a window for financial growth that will not repeat for 12 years. Your reading shows exactly how to act on it before the window closes.
               </Text>
               <Button
-                href="https://www.astroved.com/astro-services/career-astrology-report"
+                href="https://www.astroved.com/reports/yearly-horoscope-predictions?promo=SL_horoscope_predictions"
                 style={{
                   backgroundColor: CHARCOAL,
                   color: WHITE,
@@ -251,7 +250,6 @@ export default function CareerWealth() {
                 backgroundColor: AMBER,
                 display: 'inline-block',
                 padding: '6px 18px',
-                borderRadius: '2px',
                 margin: 0,
               }}
             >
@@ -262,7 +260,7 @@ export default function CareerWealth() {
           {/* CTA #3 — charcoal primary */}
           <Section style={{ padding: '0 40px 16px' }}>
             <Button
-              href="https://www.astroved.com/astro-services/career-astrology-report"
+              href="https://www.astroved.com/reports/yearly-horoscope-predictions?promo=SL_horoscope_predictions"
               style={{
                 backgroundColor: CHARCOAL,
                 color: WHITE,
@@ -283,7 +281,7 @@ export default function CareerWealth() {
           <Section style={{ padding: '8px 40px 28px' }}>
             <Text style={{ color: GREY, fontSize: '12px', margin: 0 }}>
               Delivered in 72 hours · PDF on email ·{' '}
-              <Link href="https://www.astroved.com/astro-services/career-astrology-report" style={{ color: GREY, textDecoration: 'underline' }}>
+              <Link href="https://www.astroved.com/reports/yearly-horoscope-predictions?promo=SL_horoscope_predictions" style={{ color: GREY, textDecoration: 'underline' }}>
                 See details
               </Link>
             </Text>
@@ -298,7 +296,7 @@ export default function CareerWealth() {
           <Section style={{ padding: '24px 40px' }}>
             <Text style={{ color: GREY, fontSize: '13px', fontStyle: 'italic', margin: 0, lineHeight: '1.6' }}>
               P.S. Only 3 days left before Jupiter changes position on Nov 15. This directly affects your wealth house.{' '}
-              <Link href="https://www.astroved.com/astro-services/career-astrology-report" style={{ color: CHARCOAL, textDecoration: 'underline' }}>
+              <Link href="https://www.astroved.com/reports/yearly-horoscope-predictions?promo=SL_horoscope_predictions" style={{ color: CHARCOAL, textDecoration: 'underline' }}>
                 Open your reading here.
               </Link>
             </Text>

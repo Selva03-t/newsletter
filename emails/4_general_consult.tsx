@@ -24,12 +24,12 @@ export default function GeneralConsultationNewCustomer() {
       </Preview>
 
       <Body style={{ backgroundColor: IVORY, margin: 0, padding: '40px 0', fontFamily: fontSans }}>
-        <Container style={{ maxWidth: '600px', margin: '0 auto', backgroundColor: WHITE, border: `1px solid #EDE4D8` }}>
+        <Container style={{ maxWidth: '600px', margin: '0 auto', backgroundColor: WHITE, border: '1px solid #EDE4D8' }}>
 
           {/* HEADER */}
           <Section style={{ backgroundColor: TERRA, padding: '6px 0', textAlign: 'center' }} />
           <Section style={{ padding: '24px 40px 16px', textAlign: 'center' }}>
-            
+            &nbsp;
           </Section>
 
           {/* CONTEXT STRIP */}
@@ -57,8 +57,8 @@ export default function GeneralConsultationNewCustomer() {
           </Section>
 
           <Section style={{ padding: '16px 40px 32px', textAlign: 'center' }}>
-            <Button href="https://www.astroved.com/astro-services/vedic-astrology-report"
-              style={{ backgroundColor: TERRA, color: WHITE, fontWeight: 'bold', fontSize: '15px', padding: '14px 36px', textDecoration: 'none', display: 'inline-block', borderRadius: '6px' }}>
+            <Button href="https://www.astroved.com/reports/yearly-horoscope-predictions?promo=SL_horoscope_predictions"
+              style={{ backgroundColor: TERRA, color: WHITE, fontWeight: 'bold', fontSize: '15px', padding: '14px 36px', textDecoration: 'none', display: 'inline-block' }}>
               Explore My Chart
             </Button>
           </Section>
@@ -83,12 +83,12 @@ export default function GeneralConsultationNewCustomer() {
               ◆ WHAT THIS REVEALS
             </Text>
             <Text style={{ color: DARK, fontSize: '17px', fontWeight: 'bold', fontFamily: fontSerif, margin: '0 0 20px 0' }}>
-              
+              &nbsp;
             </Text>
           </Section>
 
           <Section style={{ padding: '0 40px 10px' }}>
-            <Section style={{ backgroundColor: TERRA_LIGHT, padding: '18px 20px', borderRadius: '6px' }}>
+            <Section style={{ backgroundColor: TERRA_LIGHT, padding: '18px 20px', borderLeft: `3px solid ${TERRA}` }}>
               <Row>
                 <Column style={{ width: '32px', verticalAlign: 'middle' }}>
                   <Text style={{ color: TERRA, fontSize: '18px', fontWeight: 'bold', margin: 0 }}>✓</Text>
@@ -102,7 +102,7 @@ export default function GeneralConsultationNewCustomer() {
           </Section>
 
           <Section style={{ padding: '0 40px 10px' }}>
-            <Section style={{ backgroundColor: TERRA_LIGHT, padding: '18px 20px', borderRadius: '6px' }}>
+            <Section style={{ backgroundColor: TERRA_LIGHT, padding: '18px 20px', borderLeft: `3px solid ${TERRA}` }}>
               <Row>
                 <Column style={{ width: '32px', verticalAlign: 'middle' }}>
                   <Text style={{ color: TERRA, fontSize: '18px', fontWeight: 'bold', margin: 0 }}>✓</Text>
@@ -116,7 +116,7 @@ export default function GeneralConsultationNewCustomer() {
           </Section>
 
           <Section style={{ padding: '0 40px 24px' }}>
-            <Section style={{ backgroundColor: TERRA_LIGHT, padding: '18px 20px', borderRadius: '6px' }}>
+            <Section style={{ backgroundColor: TERRA_LIGHT, padding: '18px 20px', borderLeft: `3px solid ${TERRA}` }}>
               <Row>
                 <Column style={{ width: '32px', verticalAlign: 'middle' }}>
                   <Text style={{ color: TERRA, fontSize: '18px', fontWeight: 'bold', margin: 0 }}>✓</Text>
@@ -131,8 +131,8 @@ export default function GeneralConsultationNewCustomer() {
 
           {/* CTA #2 */}
           <Section style={{ padding: '0 40px 32px', textAlign: 'center' }}>
-            <Button href="https://www.astroved.com/astro-services/vedic-astrology-report"
-              style={{ backgroundColor: WHITE, color: TERRA_DEEP, fontWeight: 'bold', fontSize: '15px', padding: '13px 36px', textDecoration: 'none', display: 'inline-block', border: `2px solid ${TERRA}`, borderRadius: '6px' }}>
+            <Button href="https://www.astroved.com/reports/yearly-horoscope-predictions?promo=SL_horoscope_predictions"
+              style={{ backgroundColor: WHITE, color: TERRA_DEEP, fontWeight: 'bold', fontSize: '15px', padding: '13px 36px', textDecoration: 'none', display: 'inline-block', border: `2px solid ${TERRA}` }}>
               See My Full Picture
             </Button>
           </Section>
@@ -143,15 +143,15 @@ export default function GeneralConsultationNewCustomer() {
 
           {/* UNLOCK BOX */}
           <Section style={{ padding: '32px 40px' }}>
-            <Section style={{ backgroundColor: TERRA_TINT, borderRadius: '8px', padding: '28px 28px', borderTop: `3px solid ${TERRA}`, textAlign: 'center' }}>
+            <Section style={{ backgroundColor: TERRA_TINT, padding: '28px 28px', borderTop: `3px solid ${TERRA}`, textAlign: 'center' }}>
               <Text style={{ color: TERRA, fontSize: '11px', fontWeight: 'bold', letterSpacing: '2.5px', textTransform: 'uppercase', margin: '0 0 12px 0' }}>
                 ✦ SOMETHING WORTH KNOWING
               </Text>
               <Text style={{ color: DARK, fontSize: '16px', fontFamily: fontSerif, fontStyle: 'italic', margin: '0 0 24px 0', lineHeight: '1.5' }}>
                 &quot;Your current planetary period shifts on Nov 15 — here&apos;s what changes for you when it does.&quot;
               </Text>
-              <Button href="https://www.astroved.com/astro-services/vedic-astrology-report"
-                style={{ backgroundColor: TERRA, color: WHITE, fontWeight: 'bold', fontSize: '14px', padding: '12px 28px', textDecoration: 'none', display: 'inline-block', borderRadius: '6px' }}>
+              <Button href="https://www.astroved.com/reports/yearly-horoscope-predictions?promo=SL_horoscope_predictions"
+                style={{ backgroundColor: TERRA, color: WHITE, fontWeight: 'bold', fontSize: '14px', padding: '12px 28px', textDecoration: 'none', display: 'inline-block' }}>
                 Unlock My Full Reading
               </Button>
             </Section>
@@ -159,22 +159,22 @@ export default function GeneralConsultationNewCustomer() {
 
           {/* DISCOUNT BADGE */}
           <Section style={{ padding: '0 40px 20px', textAlign: 'center' }}>
-            <Text style={{ color: TERRA_DEEP, fontSize: '12px', fontWeight: 'bold', letterSpacing: '0.5px', border: `1.5px solid ${TERRA}`, display: 'inline-block', padding: '7px 22px', borderRadius: '6px', margin: 0, backgroundColor: TERRA_LIGHT }}>
+            <Text style={{ color: TERRA_DEEP, fontSize: '12px', fontWeight: 'bold', letterSpacing: '0.5px', border: `1.5px solid ${TERRA}`, display: 'inline-block', padding: '7px 22px', margin: 0, backgroundColor: TERRA_LIGHT }}>
               ✦ Welcome Offer: 25% Off Your First Reading ✦
             </Text>
           </Section>
 
           {/* CTA #3 */}
           <Section style={{ padding: '0 40px 16px', textAlign: 'center' }}>
-            <Button href="https://www.astroved.com/astro-services/vedic-astrology-report"
-              style={{ backgroundColor: TERRA, color: WHITE, fontWeight: 'bold', fontSize: '15px', padding: '15px 44px', textDecoration: 'none', display: 'inline-block', borderRadius: '6px' }}>
+            <Button href="https://www.astroved.com/reports/yearly-horoscope-predictions?promo=SL_horoscope_predictions"
+              style={{ backgroundColor: TERRA, color: WHITE, fontWeight: 'bold', fontSize: '15px', padding: '15px 44px', textDecoration: 'none', display: 'inline-block' }}>
               Start My Reading
             </Button>
           </Section>
 
           <Section style={{ padding: '8px 40px 24px', textAlign: 'center' }}>
             <Text style={{ color: GREY, fontSize: '12px', margin: 0 }}>
-              Delivered in 72 hours · PDF on email · <Link href="https://www.astroved.com/astro-services/vedic-astrology-report" style={{ color: GREY, textDecoration: 'underline' }}>See details</Link>
+              Delivered in 72 hours · PDF on email · <Link href="https://www.astroved.com/reports/yearly-horoscope-predictions?promo=SL_horoscope_predictions" style={{ color: GREY, textDecoration: 'underline' }}>See details</Link>
             </Text>
           </Section>
 
@@ -185,13 +185,13 @@ export default function GeneralConsultationNewCustomer() {
           {/* P.S. */}
           <Section style={{ padding: '24px 40px' }}>
             <Text style={{ color: GREY, fontSize: '13px', fontFamily: fontSerif, fontStyle: 'italic', margin: 0, lineHeight: '1.7' }}>
-              P.S. This is just the beginning — we&apos;ll keep helping you understand what&apos;s ahead. <Link href="https://www.astroved.com/astro-services/vedic-astrology-report" style={{ color: TERRA, textDecoration: 'underline' }}>Explore your chart here.</Link>
+              P.S. This is just the beginning — we&apos;ll keep helping you understand what&apos;s ahead. <Link href="https://www.astroved.com/reports/yearly-horoscope-predictions?promo=SL_horoscope_predictions" style={{ color: TERRA, textDecoration: 'underline' }}>Explore your chart here.</Link>
             </Text>
           </Section>
 
           {/* REMEDY UPSELL */}
           <Section style={{ padding: '0 32px 32px' }}>
-            <Section style={{ backgroundColor: WHITE, padding: '24px', borderRadius: '6px', border: `1px solid #EDE4D8`, borderTop: `3px solid ${TERRA}` }}>
+            <Section style={{ backgroundColor: WHITE, padding: '24px', border: '1px solid #EDE4D8', borderTop: `3px solid ${TERRA}` }}>
               <Text style={{ color: DARK, fontSize: '14px', fontWeight: 'bold', margin: '0 0 8px 0' }}>
                 Recommended Next Step: Personalized Kundli Remedy Consultation
               </Text>
@@ -199,8 +199,8 @@ export default function GeneralConsultationNewCustomer() {
                 A one-on-one session to walk through your remedies in detail.
               </Text>
               <Button
-                href="https://www.astroved.com/astro-services/vedic-astrology-report"
-                style={{ backgroundColor: WHITE, color: TERRA_DEEP, fontWeight: 'bold', fontSize: '14px', padding: '10px 24px', textDecoration: 'none', display: 'inline-block', borderRadius: '6px', border: `1px solid ${TERRA}` }}
+                href="https://www.astroved.com/reports/yearly-horoscope-predictions?promo=SL_horoscope_predictions"
+                style={{ backgroundColor: WHITE, color: TERRA_DEEP, fontWeight: 'bold', fontSize: '14px', padding: '10px 24px', textDecoration: 'none', display: 'inline-block', border: `1px solid ${TERRA}` }}
               >
                 Book My Consultation
               </Button>
@@ -208,7 +208,7 @@ export default function GeneralConsultationNewCustomer() {
           </Section>
 
           {/* FOOTER */}
-          <Section style={{ padding: '20px 40px', textAlign: 'center', borderTop: `1px solid #EDE4D8` }}>
+          <Section style={{ padding: '20px 40px', textAlign: 'center', borderTop: '1px solid #EDE4D8' }}>
             <Text style={{ color: GREY, fontSize: '11px', margin: 0 }}>
               <Link href="https://www.astroved.com/unsubscribe" style={{ color: GREY, textDecoration: 'underline' }}>Unsubscribe</Link>
               {'  ·  '}

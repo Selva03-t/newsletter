@@ -1,117 +1,118 @@
 import React from 'react';
-import { Html, Head, Preview, Body, Tailwind } from '@react-email/components';
+import {
+  Html, Head, Preview, Body, Container,
+  Section, Row, Column, Text, Button, Link, Hr, Img,
+} from '@react-email/components';
+
+const BG          = '#F7F3EE';
+const CREAM       = '#FDFBF7';
+const INDIGO      = '#3730A3';
+const INDIGO_DEEP = '#1E1B5E';
+const AMBER       = '#D97706';
+const AMBER_LIGHT = '#FEF3C7';
+const WHITE       = '#FFFFFF';
+const GREY        = '#6B7280';
+const DARK        = '#1F2937';
+const DIVIDER     = '#E5E7EB';
+const CTA_URL     = 'https://www.astroved.com/reports/yearly-horoscope-predictions?promo=SL_horoscope_predictions';
+const fontSans    = '"Helvetica Neue", Arial, sans-serif';
+const fontSerif   = 'Georgia, "Times New Roman", serif';
 
 export default function Astro() {
   return (
-    <Tailwind config={{
-      theme: {
-        extend: {
-          fontFamily: {
-            calibra: ['Calibri', 'Helvetica', 'Arial', 'sans-serif']
-          }
-        }
-      }
-    }}>
-      <Html>
-        <Head />
-        <Preview>We've Missed You! Are unexplained delays or sudden obstacles affecting your progress?</Preview>
-        <Body style={{ backgroundColor: '#F4F4F5', padding: '40px 0' }}>
-          <div className="max-w-2xl mx-auto bg-[#Fdfbf7] border border-gray-200 shadow-2xl rounded-2xl overflow-hidden font-sans my-10">
-            
-            {/* 1. Header - Premium Astro Branding */}
-            <div className=" text-center border-b-4 border-amber-500 flex justify-center py-4">
-              <img src="https://cdn.astroved.com/images/images-av/AstroVed-Logo.svg" className='object-contain w-40 h-20' alt="ASTROVED" /> 
-            </div>
+    <Html lang="en">
+      <Head />
+      <Preview>We&apos;ve Missed You! Are unexplained delays or sudden obstacles affecting your progress?</Preview>
 
-            {/* 2. Hero Section with Background Image & Overlay */}
-            <div className="relative text-center py-16 px-6">
-              {/* Background Image (Stars/Space) */}
-              <div 
-                className="absolute inset-0 z-0 bg-cover bg-center opacity-90"
-                style={{ backgroundImage: "url('https://cdn.astroved.com/images/blogs/2026/07/ascendant-vs-moon-sign-vedic-astrology-featured.png')" }}
-              ></div>
-              {/* Dark Overlay for Text Readability */}
-              <div className="absolute inset-0 z-0 bg-indigo-950/70"></div>
-              
-              {/* Hero Content */}
-              <div className="relative z-10">
-                <h2 className="text-4xl font-calibra font-bold text-white mb-4 drop-shadow-md animate-bounce">We've Missed You! </h2>
-                <p className="text-lg font-calibra text-indigo-100 max-w-md mx-auto font-light drop-shadow-sm">
-                  Are unexplained delays or sudden obstacles affecting your progress? Let the stars reveal why.
-                </p>
-              </div>
-            </div>
+      <Body style={{ backgroundColor: BG, margin: 0, padding: '40px 0', fontFamily: fontSans }}>
+        <Container style={{ maxWidth: '600px', margin: '0 auto', backgroundColor: CREAM, border: `1px solid ${DIVIDER}` }}>
 
-            {/* 3. Main Content Area */}
-            <div className="p-10">
-              <div className="prose font-calibra prose-slate max-w-none text-gray-700 text-base leading-relaxed mb-10 text-center">
-                <p>
-                  It’s been a while since you checked your cosmic path. Sometimes, sudden shifts in career, finance, or relationships are the direct result of major planetary transits like <span className='text-xl font-bold'>Sade Sati</span> (the 7.5-year cycle of Saturn).
-                </p>
-                <p>
-                  To welcome you back, we want to help you understand your current planetary periods and navigate them with clarity.
-                </p>
-              </div>
+          {/* HERO BANNER */}
+          <Section style={{ backgroundColor: INDIGO_DEEP, padding: '40px 40px 32px', textAlign: 'center' }}>
+            <Text style={{ color: AMBER, fontSize: '11px', fontWeight: 'bold', letterSpacing: '3px', textTransform: 'uppercase', margin: '0 0 16px 0', fontFamily: fontSans }}>
+              ✦ WE&apos;VE MISSED YOU ✦
+            </Text>
+            <Text style={{ color: WHITE, fontSize: '30px', fontWeight: 'bold', margin: '0 0 12px 0', lineHeight: '1.2', fontFamily: fontSerif }}>
+              Are unexplained obstacles<br />holding you back?
+            </Text>
+            <Text style={{ color: '#C7D2FE', fontSize: '14px', margin: '0 0 28px 0', lineHeight: '1.65', fontFamily: fontSans }}>
+              Sometimes the delays, setbacks, and sudden blocks you feel aren&apos;t random —
+              they&apos;re tied to where Saturn sits in your chart right now.
+            </Text>
+            <Button
+              href={CTA_URL}
+              style={{ backgroundColor: AMBER, color: INDIGO_DEEP, fontWeight: 'bold', fontSize: '15px', fontFamily: fontSans, padding: '14px 36px', textDecoration: 'none', display: 'inline-block' }}
+            >
+              Claim 50% OFF: Sade Sati Report
+            </Button>
+            <Text style={{ color: '#A5B4FC', fontSize: '11px', margin: '12px 0 0 0', fontFamily: fontSans, letterSpacing: '1px', textTransform: 'uppercase' }}>
+              ⏳ Offer Valid for 48 Hours Only
+            </Text>
+          </Section>
 
-              {/* 4. PRIMARY CTA: The Main Offer (Glow Effect) */}
-              <div className="text-center mb-5 relative">
-                <div className=" h-full"></div>
-                <a href="https://www.astroved.com/" style={{ textDecoration: 'none' }}>
-                  <button className="relative bg-gradient-to-r from-amber-500 to-amber-600 hover:from-indigo-400 hover:to-amber-500 text-indigo-950 font-extrabold py-4 px-10 rounded-full text-lg transition-all transform hover:-translate-y-1 w-full sm:w-auto border border-gray-300">
-                    Claim 50% OFF: Sade Sati Report
-                  </button>
-                </a>
-                <p className="text-xs text-gray-500 mt-4 font-medium uppercase tracking-wider animate-pulse">⏳ Offer Valid for 48 Hours Only</p>
-              </div>
+          {/* DIVIDER */}
+          <Section style={{ padding: '0 40px' }}>
+            <Hr style={{ borderColor: DIVIDER, margin: 0 }} />
+          </Section>
 
-              {/* Divider */}
-              <div className="flex items-center justify-center gap-4 mb-5 opacity-60">
-                <div className="h-px w-16 bg-gradient-to-r from-transparent to-indigo-300"></div>
-                <span className="text-indigo-400 text-xl">✦</span>
-                <div className="h-px w-16 bg-gradient-to-l from-transparent to-indigo-300"></div>
-              </div>
+          {/* BODY COPY */}
+          <Section style={{ padding: '32px 48px', textAlign: 'center' }}>
+            <Text style={{ color: DARK, fontSize: '15px', margin: '0 0 16px 0', lineHeight: '1.7', fontFamily: fontSerif }}>
+              It&apos;s been a while since you checked your cosmic path. Sometimes, sudden shifts in career,
+              finance, or relationships are the direct result of major planetary transits like{' '}
+              <strong>Sade Sati</strong> (the 7.5-year cycle of Saturn).
+            </Text>
+            <Text style={{ color: GREY, fontSize: '14px', margin: 0, lineHeight: '1.7', fontFamily: fontSans }}>
+              To welcome you back, we want to help you understand your current planetary periods
+              and navigate them with clarity.
+            </Text>
+          </Section>
 
-              {/* 5. THE UPSELL: Remedy / Pooja (Premium Card) */}
-              <div className="bg-white border border-indigo-100 rounded-2xl p-8 shadow-[0_8px_30px_rgb(0,0,0,0.04)] relative overflow-hidden group hover:shadow-[0_8px_30px_rgb(0,0,0,0.08)] transition-all">
-                
-                {/* Decorative Background Element */}
-                <div className="absolute -right-10 -top-10 w-40 h-40 bg-indigo-50 rounded-full opacity-50 group-hover:scale-110 transition-transform duration-500"></div>
+          {/* DIVIDER */}
+          <Section style={{ padding: '0 40px' }}>
+            <Hr style={{ borderColor: DIVIDER, margin: 0 }} />
+          </Section>
 
-                <div className="relative z-10 text-center">
-                  <span className="text-xs font-extrabold text-indigo-600 bg-indigo-50 px-4 py-1.5 rounded-full uppercase tracking-wider mb-4 inline-block">
-                    Recommended Remedy
-                  </span>
-                  
-                  <h3 className="text-2xl font-serif font-bold text-indigo-950 mt-2 mb-3 font-serif">Remove Cosmic Obstacles</h3>
-                  <p className="text-gray-600 text-sm mb-8 px-4 leading-relaxed font-calibra">
-                    Minimize the negative impacts of Saturn and restore peace in your life with our specialized, authentic Vedic Shani Shanti Pooja.
-                  </p>
-                  
-                  <a href="https://www.astroved.com/" style={{ textDecoration: 'none' }}>
-                    <button className="bg-amber-300 hover:bg-amber-500 text-white font-semibold font-calibra py-3.5 px-8 rounded-xl shadow-md transition-colors w-full sm:w-auto border border-white-800">
-                      Book Shani Shanti Pooja
-                    </button>
-                  </a>
-                </div>
-              </div>
+          {/* REMEDY UPSELL CARD */}
+          <Section style={{ padding: '28px 40px 32px' }}>
+            <Section style={{ backgroundColor: AMBER_LIGHT, padding: '28px 28px', borderTop: `3px solid ${AMBER}` }}>
+              <Text style={{ color: INDIGO, fontSize: '10px', fontWeight: 'bold', letterSpacing: '2.5px', textTransform: 'uppercase', margin: '0 0 10px 0', textAlign: 'center', fontFamily: fontSans }}>
+                ✦ Recommended Remedy
+              </Text>
+              <Text style={{ color: INDIGO_DEEP, fontSize: '20px', fontWeight: 'bold', margin: '0 0 10px 0', lineHeight: '1.3', textAlign: 'center', fontFamily: fontSerif }}>
+                Remove Cosmic Obstacles
+              </Text>
+              <Text style={{ color: GREY, fontSize: '13px', margin: '0 0 20px 0', lineHeight: '1.65', textAlign: 'center', fontFamily: fontSans }}>
+                Minimize the negative impacts of Saturn and restore peace in your life with our
+                specialized, authentic Vedic Shani Shanti Pooja.
+              </Text>
+              <Section style={{ textAlign: 'center' }}>
+                <Button
+                  href={CTA_URL}
+                  style={{ backgroundColor: INDIGO, color: WHITE, fontWeight: 'bold', fontSize: '14px', fontFamily: fontSans, padding: '12px 28px', textDecoration: 'none', display: 'inline-block' }}
+                >
+                  Book Shani Shanti Pooja
+                </Button>
+              </Section>
+            </Section>
+          </Section>
 
-            </div>
+          {/* FOOTER */}
+          <Section style={{ padding: '20px 40px', textAlign: 'center', backgroundColor: '#F9FAFB', borderTop: `1px solid ${DIVIDER}` }}>
+            <Text style={{ color: GREY, fontSize: '11px', margin: 0, fontFamily: fontSans }}>
+              © 2026 AstroVed. All rights reserved.
+            </Text>
+            <Text style={{ color: GREY, fontSize: '11px', margin: '8px 0 0 0', fontFamily: fontSans }}>
+              <Link href="https://www.astroved.com/unsubscribe" style={{ color: GREY, textDecoration: 'underline' }}>Unsubscribe</Link>
+              {'  ·  '}
+              <Link href="https://www.astroved.com/privacy-policy" style={{ color: GREY, textDecoration: 'underline' }}>Privacy Policy</Link>
+              {'  ·  '}
+              <Link href="https://www.astroved.com/" style={{ color: GREY, textDecoration: 'underline' }}>View in Browser</Link>
+            </Text>
+          </Section>
 
-            {/* 6. Footer Area */}
-            <div className="bg-gray-50 border-t border-gray-200 text-center py-8 text-xs text-gray-500">
-              <p className="font-semibold text-gray-700">© 2026 AstroVed. All rights reserved.</p>
-              <p className="mt-3 space-x-4">
-                <a href="https://www.astroved.com/" className="hover:text-indigo-600 transition-colors">Unsubscribe</a> 
-                <span className="text-gray-300">|</span> 
-                <a href="https://www.astroved.com/" className="hover:text-indigo-600 transition-colors">Privacy Policy</a>
-                <span className="text-gray-300">|</span> 
-                <a href="https://www.astroved.com/" className="hover:text-indigo-600 transition-colors">View in Browser</a>
-              </p>
-            </div>
-            
-          </div>
-        </Body>
-      </Html>
-    </Tailwind>
+        </Container>
+      </Body>
+    </Html>
   );
 }

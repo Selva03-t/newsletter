@@ -1,4 +1,4 @@
-﻿import React from 'react';
+import React from 'react';
 import {
   Html, Head, Preview, Body, Container,
   Section, Row, Column, Img, Text, Button, Link, Hr,
@@ -60,7 +60,7 @@ export default function LoveMarriage() {
 
           {/* CTA #1 */}
           <Section style={{ padding: '0 40px 32px', textAlign: 'center' }}>
-            <Button href="https://www.astroved.com/astro-services/love-astrology-report"
+            <Button href="https://www.astroved.com/reports/yearly-horoscope-predictions?promo=SL_horoscope_predictions"
               style={{ backgroundColor: GOLD, color: NAVY, fontWeight: 'bold', fontSize: '15px', fontFamily: sansStack, padding: '14px 36px', textDecoration: 'none', display: 'inline-block', borderRadius: '4px' }}>
               Open My Reading
             </Button>
@@ -118,7 +118,7 @@ export default function LoveMarriage() {
 
           {/* CTA #2 */}
           <Section style={{ padding: '0 40px 32px', textAlign: 'center' }}>
-            <Button href="https://www.astroved.com/astro-services/love-astrology-report"
+            <Button href="https://www.astroved.com/reports/yearly-horoscope-predictions?promo=SL_horoscope_predictions"
               style={{ backgroundColor: NAVY, color: WHITE, fontWeight: 'bold', fontSize: '15px', fontFamily: sansStack, padding: '14px 36px', textDecoration: 'none', display: 'inline-block', borderRadius: '4px' }}>
               Show Me My Reading
             </Button>
@@ -134,7 +134,7 @@ export default function LoveMarriage() {
                 Venus changes signs on Nov 15, directly affecting your relationship house. The shift resets the emotional tone of your closest bonds — your reading identifies the exact window of opportunity this creates for you.
               </Text>
               <Section style={{ textAlign: 'center' }}>
-                <Button href="https://www.astroved.com/astro-services/love-astrology-report"
+                <Button href="https://www.astroved.com/reports/yearly-horoscope-predictions?promo=SL_horoscope_predictions"
                   style={{ backgroundColor: GOLD, color: NAVY, fontWeight: 'bold', fontSize: '14px', fontFamily: sansStack, padding: '12px 32px', textDecoration: 'none', display: 'inline-block', borderRadius: '4px' }}>
                   Unlock Reading
                 </Button>
@@ -144,14 +144,14 @@ export default function LoveMarriage() {
 
           {/* DISCOUNT BADGE */}
           <Section style={{ padding: '0 40px 24px', textAlign: 'center' }}>
-            <Text style={{ color: GOLD, fontSize: '12px', fontFamily: sansStack, fontWeight: 'bold', letterSpacing: '1.5px', textTransform: 'uppercase', border: `1px solid ${GOLD}`, display: 'inline-block', padding: '6px 20px', borderRadius: '20px', margin: 0 }}>
+            <Text style={{ color: GOLD, fontSize: '12px', fontFamily: sansStack, fontWeight: 'bold', letterSpacing: '1.5px', textTransform: 'uppercase', border: `1px solid ${GOLD}`, display: 'inline-block', padding: '6px 20px', margin: 0 }}>
               ⟲ FLAT 25% OFF Today ⟲
             </Text>
           </Section>
 
           {/* CTA #3 */}
           <Section style={{ padding: '0 40px 16px', textAlign: 'center' }}>
-            <Button href="https://www.astroved.com/astro-services/love-astrology-report"
+            <Button href="https://www.astroved.com/reports/yearly-horoscope-predictions?promo=SL_horoscope_predictions"
               style={{ backgroundColor: GOLD, color: NAVY, fontWeight: 'bold', fontSize: '16px', fontFamily: sansStack, padding: '16px 40px', textDecoration: 'none', display: 'inline-block', borderRadius: '4px' }}>
               Get My Reading Now
             </Button>
@@ -161,7 +161,7 @@ export default function LoveMarriage() {
           <Section style={{ padding: '8px 40px 24px', textAlign: 'center' }}>
             <Text style={{ color: MUTED, fontSize: '12px', fontFamily: sansStack, margin: 0 }}>
               Delivered in 72 hours · PDF on email ·{' '}
-              <Link href="https://www.astroved.com/astro-services/love-astrology-report" style={{ color: MUTED, textDecoration: 'underline' }}>See details</Link>
+              <Link href="https://www.astroved.com/reports/yearly-horoscope-predictions?promo=SL_horoscope_predictions" style={{ color: MUTED, textDecoration: 'underline' }}>See details</Link>
             </Text>
           </Section>
 
@@ -171,7 +171,7 @@ export default function LoveMarriage() {
           <Section style={{ padding: '20px 40px' }}>
             <Text style={{ color: MUTED, fontSize: '13px', fontFamily: fontStack, fontStyle: 'italic', margin: 0, lineHeight: '1.6' }}>
               P.S. Only 3 days left before Venus changes signs on Nov 15. This affects your relationship house directly.{' '}
-              <Link href="https://www.astroved.com/astro-services/love-astrology-report" style={{ color: NAVY, textDecoration: 'underline' }}>Open your reading here.</Link>
+              <Link href="https://www.astroved.com/reports/yearly-horoscope-predictions?promo=SL_horoscope_predictions" style={{ color: NAVY, textDecoration: 'underline' }}>Open your reading here.</Link>
             </Text>
           </Section>
 

@@ -23,11 +23,11 @@ export default function LoveMarriageRecurring() {
       </Preview>
 
       <Body style={{ backgroundColor: CREAM, margin: 0, padding: '32px 0', fontFamily: fontSans }}>
-        <Container style={{ maxWidth: '600px', margin: '0 auto', backgroundColor: WHITE, borderRadius: '12px', overflow: 'hidden', boxShadow: '0 4px 20px rgba(0,0,0,0.04)' }}>
+        <Container style={{ maxWidth: '600px', margin: '0 auto', backgroundColor: WHITE }}>
 
           {/* HEADER */}
           <Section style={{ padding: '24px 40px 16px', textAlign: 'center', backgroundColor: AMBER_LIGHT }}>
-            
+            &nbsp;
           </Section>
 
           {/* CONTEXT STRIP */}
@@ -52,8 +52,8 @@ export default function LoveMarriageRecurring() {
 
           {/* CTA #1 */}
           <Section style={{ padding: '16px 40px 32px', textAlign: 'center' }}>
-            <Button href="https://www.astroved.com/astro-services/love-astrology-report"
-              style={{ backgroundColor: AMBER, color: WHITE, fontWeight: 'bold', fontSize: '15px', padding: '14px 40px', textDecoration: 'none', display: 'inline-block', borderRadius: '999px' }}>
+            <Button href="https://www.astroved.com/reports/yearly-horoscope-predictions?promo=SL_horoscope_predictions"
+              style={{ backgroundColor: AMBER, color: WHITE, fontWeight: 'bold', fontSize: '15px', padding: '14px 40px', textDecoration: 'none', display: 'inline-block' }}>
               See My Outlook
             </Button>
           </Section>
@@ -90,7 +90,7 @@ export default function LoveMarriageRecurring() {
                 </Column>
               </Row>
             </Section>
-            
+
             <Section style={{ padding: '12px 0' }}>
               <Row>
                 <Column style={{ width: '36px', verticalAlign: 'top' }}>
@@ -118,8 +118,8 @@ export default function LoveMarriageRecurring() {
 
           {/* CTA #2 */}
           <Section style={{ padding: '0 40px 32px', textAlign: 'center' }}>
-            <Button href="https://www.astroved.com/astro-services/love-astrology-report"
-              style={{ backgroundColor: WHITE, color: AMBER_DEEP, fontWeight: 'bold', fontSize: '15px', padding: '13px 36px', textDecoration: 'none', display: 'inline-block', border: `2px solid ${AMBER}`, borderRadius: '999px' }}>
+            <Button href="https://www.astroved.com/reports/yearly-horoscope-predictions?promo=SL_horoscope_predictions"
+              style={{ backgroundColor: WHITE, color: AMBER_DEEP, fontWeight: 'bold', fontSize: '15px', padding: '13px 36px', textDecoration: 'none', display: 'inline-block', border: `2px solid ${AMBER}` }}>
               Check My Compatibility
             </Button>
           </Section>
@@ -130,15 +130,15 @@ export default function LoveMarriageRecurring() {
 
           {/* UNLOCK BOX */}
           <Section style={{ padding: '32px 40px' }}>
-            <Section style={{ backgroundColor: CREAM, borderRadius: '12px', padding: '32px 28px', border: `1px solid ${DIVIDER}`, textAlign: 'center' }}>
+            <Section style={{ backgroundColor: CREAM, padding: '32px 28px', border: `1px solid ${DIVIDER}`, textAlign: 'center' }}>
               <Text style={{ color: AMBER, fontSize: '11px', fontWeight: 'bold', letterSpacing: '2px', textTransform: 'uppercase', margin: '0 0 12px 0' }}>
                 ✦ THIS MONTH&apos;S SHIFT
               </Text>
               <Text style={{ color: CHARCOAL, fontSize: '16px', margin: '0 0 24px 0', lineHeight: '1.5', fontStyle: 'italic' }}>
                 &quot;Venus is currently moving through your 7th house of partnerships — here&apos;s exactly how that&apos;s shaping your relationships right now.&quot;
               </Text>
-              <Button href="https://www.astroved.com/astro-services/love-astrology-report"
-                style={{ backgroundColor: AMBER, color: WHITE, fontWeight: 'bold', fontSize: '14px', padding: '12px 28px', textDecoration: 'none', display: 'inline-block', borderRadius: '999px' }}>
+              <Button href="https://www.astroved.com/reports/yearly-horoscope-predictions?promo=SL_horoscope_predictions"
+                style={{ backgroundColor: AMBER, color: WHITE, fontWeight: 'bold', fontSize: '14px', padding: '12px 28px', textDecoration: 'none', display: 'inline-block' }}>
                 Unlock My Reading
               </Button>
             </Section>
@@ -146,22 +146,22 @@ export default function LoveMarriageRecurring() {
 
           {/* DISCOUNT BADGE */}
           <Section style={{ padding: '0 40px 20px', textAlign: 'center' }}>
-            <Text style={{ color: AMBER_DEEP, fontSize: '12px', fontWeight: 'bold', letterSpacing: '0.5px', border: `1px solid ${AMBER}`, display: 'inline-block', padding: '6px 22px', borderRadius: '999px', margin: 0, backgroundColor: AMBER_LIGHT }}>
+            <Text style={{ color: AMBER_DEEP, fontSize: '12px', fontWeight: 'bold', letterSpacing: '0.5px', border: `1px solid ${AMBER}`, display: 'inline-block', padding: '6px 22px', margin: 0, backgroundColor: AMBER_LIGHT }}>
               ✦ This Month Only: 25% Off ✦
             </Text>
           </Section>
 
           {/* CTA #3 */}
           <Section style={{ padding: '0 40px 16px', textAlign: 'center' }}>
-            <Button href="https://www.astroved.com/astro-services/love-astrology-report"
-              style={{ backgroundColor: AMBER, color: WHITE, fontWeight: 'bold', fontSize: '16px', padding: '16px 48px', textDecoration: 'none', display: 'inline-block', borderRadius: '999px' }}>
+            <Button href="https://www.astroved.com/reports/yearly-horoscope-predictions?promo=SL_horoscope_predictions"
+              style={{ backgroundColor: AMBER, color: WHITE, fontWeight: 'bold', fontSize: '16px', padding: '16px 48px', textDecoration: 'none', display: 'inline-block' }}>
               Get My Reading
             </Button>
           </Section>
 
           <Section style={{ padding: '8px 40px 24px', textAlign: 'center' }}>
             <Text style={{ color: GREY, fontSize: '12px', margin: 0 }}>
-              Delivered in 72 hours · PDF on email · <Link href="https://www.astroved.com/astro-services/love-astrology-report" style={{ color: GREY, textDecoration: 'underline' }}>See details</Link>
+              Delivered in 72 hours · PDF on email · <Link href="https://www.astroved.com/reports/yearly-horoscope-predictions?promo=SL_horoscope_predictions" style={{ color: GREY, textDecoration: 'underline' }}>See details</Link>
             </Text>
           </Section>
 
@@ -172,13 +172,13 @@ export default function LoveMarriageRecurring() {
           {/* P.S. */}
           <Section style={{ padding: '24px 40px' }}>
             <Text style={{ color: GREY, fontSize: '13px', margin: 0, lineHeight: '1.6', textAlign: 'center' }}>
-              P.S. This outlook refreshes every month — <Link href="https://www.astroved.com/astro-services/love-astrology-report" style={{ color: AMBER_DEEP, textDecoration: 'underline' }}>see what&apos;s true for you right now.</Link>
+              P.S. This outlook refreshes every month — <Link href="https://www.astroved.com/reports/yearly-horoscope-predictions?promo=SL_horoscope_predictions" style={{ color: AMBER_DEEP, textDecoration: 'underline' }}>see what&apos;s true for you right now.</Link>
             </Text>
           </Section>
 
           {/* REMEDY UPSELL */}
           <Section style={{ padding: '0 32px 32px' }}>
-            <Section style={{ backgroundColor: AMBER_LIGHT, padding: '24px', borderRadius: '12px' }}>
+            <Section style={{ backgroundColor: AMBER_LIGHT, padding: '24px', border: `1px solid ${DIVIDER}` }}>
               <Text style={{ color: AMBER_DEEP, fontSize: '14px', fontWeight: 'bold', margin: '0 0 8px 0' }}>
                 Recommended Remedy: Kalathra Dosha / Venus Remedy Pooja
               </Text>
@@ -186,8 +186,8 @@ export default function LoveMarriageRecurring() {
                 Ease relationship friction and strengthen harmony in your partnerships.
               </Text>
               <Button
-                href="https://www.astroved.com/astro-services/love-astrology-report"
-                style={{ backgroundColor: WHITE, color: AMBER_DEEP, fontWeight: 'bold', fontSize: '14px', padding: '10px 24px', textDecoration: 'none', display: 'inline-block', borderRadius: '999px', border: `1px solid ${AMBER}` }}
+                href="https://www.astroved.com/reports/yearly-horoscope-predictions?promo=SL_horoscope_predictions"
+                style={{ backgroundColor: WHITE, color: AMBER_DEEP, fontWeight: 'bold', fontSize: '14px', padding: '10px 24px', textDecoration: 'none', display: 'inline-block', border: `1px solid ${AMBER}` }}
               >
                 Book Venus Remedy Pooja
               </Button>

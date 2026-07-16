@@ -122,7 +122,7 @@ export default function LovesMarriage() {
           <Section style={{ padding: '0 40px 32px', textAlign: 'center' }}>
             <Button
               href="https://www.astroved.com/reports/yearly-horoscope-predictions?promo=SL_horoscope_predictions"
-              style={{ backgroundColor: WHITE, color: AMBER_DEEP, fontWeight: 'bold', fontSize: '15px', padding: '13px 36px', textDecoration: 'none', display: 'inline-block', border: `2px solid ${AMBER}`, borderRadius: '999px' }}
+              style={{ backgroundColor: WHITE, color: AMBER_DEEP, fontWeight: 'bold', fontSize: '15px', padding: '13px 36px', textDecoration: 'none', display: 'inline-block', borderTop: `2px solid ${AMBER}`, borderRight: `2px solid ${AMBER}`, borderBottom: `2px solid ${AMBER}`, borderLeft: `2px solid ${AMBER}` }}
             >
               See My Marriage Prospects
             </Button>

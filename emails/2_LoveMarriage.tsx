@@ -22,7 +22,7 @@ export default function LoveMarriage() {
         Your Love &amp; Marriage reading is ready — Venus changes signs soon, directly affecting your relationship house.
       </Preview>
       <Body style={{ backgroundColor: OFFWHITE, margin: 0, padding: '32px 0', fontFamily: fontStack }}>
-        <Container style={{ maxWidth: '600px', margin: '0 auto', backgroundColor: WHITE, border: `1px solid ${NAVY}` }}>
+        <Container style={{ maxWidth: '600px', margin: '0 auto', backgroundColor: WHITE, borderTop: `1px solid ${NAVY}`, borderRight: `1px solid ${NAVY}`, borderBottom: `1px solid ${NAVY}`, borderLeft: `1px solid ${NAVY}` }}>
 
           {/* HEADER WORDMARK */}
           <Section style={{ backgroundColor: NAVY, padding: '20px 40px', textAlign: 'center', borderBottom: `3px solid ${GOLD}` }}>
@@ -70,7 +70,7 @@ export default function LoveMarriage() {
 
           {/* BENEFIT CARD */}
           <Section style={{ padding: '32px 40px' }}>
-            <Section style={{ border: `1px solid ${NAVY}`, borderTop: `3px solid ${GOLD}`, backgroundColor: WHITE, padding: '28px' }}>
+            <Section style={{ borderTop: `3px solid ${GOLD}`, borderRight: `1px solid ${NAVY}`, borderBottom: `1px solid ${NAVY}`, borderLeft: `1px solid ${NAVY}`, backgroundColor: WHITE, padding: '28px' }}>
               <Text style={{ color: GOLD, fontSize: '10px', fontFamily: sansStack, fontWeight: 'bold', letterSpacing: '2.5px', textTransform: 'uppercase', margin: '0 0 10px 0' }}>
                 ◆ WHAT THIS REVEALS
               </Text>
@@ -126,7 +126,7 @@ export default function LoveMarriage() {
 
           {/* DARK UNLOCK BOX */}
           <Section style={{ padding: '0 40px 32px' }}>
-            <Section style={{ backgroundColor: NAVY, padding: '28px', border: `1px solid ${GOLD}` }}>
+            <Section style={{ backgroundColor: NAVY, padding: '28px', borderTop: `1px solid ${GOLD}`, borderRight: `1px solid ${GOLD}`, borderBottom: `1px solid ${GOLD}`, borderLeft: `1px solid ${GOLD}` }}>
               <Text style={{ color: GOLD, fontSize: '10px', fontFamily: sansStack, fontWeight: 'bold', letterSpacing: '2.5px', textTransform: 'uppercase', margin: '0 0 12px 0', textAlign: 'center' }}>
                 🔒 UNLOCK YOUR READING
               </Text>
@@ -144,7 +144,7 @@ export default function LoveMarriage() {
 
           {/* DISCOUNT BADGE */}
           <Section style={{ padding: '0 40px 24px', textAlign: 'center' }}>
-            <Text style={{ color: GOLD, fontSize: '12px', fontFamily: sansStack, fontWeight: 'bold', letterSpacing: '1.5px', textTransform: 'uppercase', border: `1px solid ${GOLD}`, display: 'inline-block', padding: '6px 20px', margin: 0 }}>
+            <Text style={{ color: GOLD, fontSize: '12px', fontFamily: sansStack, fontWeight: 'bold', letterSpacing: '1.5px', textTransform: 'uppercase', borderTop: `1px solid ${GOLD}`, borderRight: `1px solid ${GOLD}`, borderBottom: `1px solid ${GOLD}`, borderLeft: `1px solid ${GOLD}`, display: 'inline-block', padding: '6px 20px', margin: 0 }}>
               ⟲ FLAT 25% OFF Today ⟲
             </Text>
           </Section>

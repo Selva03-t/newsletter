@@ -27,7 +27,7 @@ export default function GeneralConsultations() {
       </Preview>
 
       <Body style={{ backgroundColor: IVORY, margin: 0, padding: '40px 0', fontFamily: fontSans }}>
-        <Container style={{ maxWidth: '600px', margin: '0 auto', backgroundColor: WHITE, border: `1px solid #EDE4D8` }}>
+        <Container style={{ maxWidth: '600px', margin: '0 auto', backgroundColor: WHITE, borderTop: '1px solid #EDE4D8', borderRight: '1px solid #EDE4D8', borderBottom: '1px solid #EDE4D8', borderLeft: '1px solid #EDE4D8' }}>
 
           {/* HEADER — terracotta top accent */}
           <Section style={{ backgroundColor: TERRA, padding: '6px 0', textAlign: 'center' }} />
@@ -143,7 +143,7 @@ export default function GeneralConsultations() {
           <Section style={{ padding: '0 40px 28px', textAlign: 'center' }}>
             <Button
               href="https://www.astroved.com/reports/yearly-horoscope-predictions?promo=SL_horoscope_predictions"
-              style={{ backgroundColor: WHITE, color: TERRA_DEEP, fontWeight: 'bold', fontSize: '15px', fontFamily: fontSans, padding: '13px 36px', textDecoration: 'none', display: 'inline-block', border: `2px solid ${TERRA}`, borderRadius: '6px' }}
+              style={{ backgroundColor: WHITE, color: TERRA_DEEP, fontWeight: 'bold', fontSize: '15px', fontFamily: fontSans, padding: '13px 36px', textDecoration: 'none', display: 'inline-block', borderTop: `2px solid ${TERRA}`, borderRight: `2px solid ${TERRA}`, borderBottom: `2px solid ${TERRA}`, borderLeft: `2px solid ${TERRA}` }}
             >
               Review My Planetary Periods
             </Button>
@@ -179,7 +179,7 @@ export default function GeneralConsultations() {
 
           {/* DISCOUNT BADGE — new member framing */}
           <Section style={{ padding: '0 40px 20px', textAlign: 'center' }}>
-            <Text style={{ color: TERRA_DEEP, fontSize: '12px', fontWeight: 'bold', letterSpacing: '0.5px', fontFamily: fontSans, border: `1.5px solid ${TERRA}`, display: 'inline-block', padding: '7px 22px', margin: 0, backgroundColor: TERRA_LIGHT }}>
+            <Text style={{ color: TERRA_DEEP, fontSize: '12px', fontWeight: 'bold', letterSpacing: '0.5px', fontFamily: fontSans, borderTop: `1.5px solid ${TERRA}`, borderRight: `1.5px solid ${TERRA}`, borderBottom: `1.5px solid ${TERRA}`, borderLeft: `1.5px solid ${TERRA}`, display: 'inline-block', padding: '7px 22px', margin: 0, backgroundColor: TERRA_LIGHT }}>
               🎁 Welcome Offer: 25% Off Your First Reading
             </Text>
           </Section>

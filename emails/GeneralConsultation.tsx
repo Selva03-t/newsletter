@@ -55,7 +55,7 @@ export default function GeneralConsultation() {
           <Section style={{ padding: '24px 40px', textAlign: 'center' }}>
             <Button
               href="https://www.astroved.com/reports/yearly-horoscope-predictions?promo=SL_horoscope_predictions"
-              style={{ backgroundColor: 'transparent', color: PLUM, fontWeight: 'bold', fontSize: '14px', fontFamily: fontSerif, padding: '12px 32px', textDecoration: 'none', display: 'inline-block', border: `1.5px solid ${PLUM}`, borderRadius: '0' }}
+              style={{ backgroundColor: 'transparent', color: PLUM, fontWeight: 'bold', fontSize: '14px', fontFamily: fontSerif, padding: '12px 32px', textDecoration: 'none', display: 'inline-block', borderTop: `1.5px solid ${PLUM}`, borderRight: `1.5px solid ${PLUM}`, borderBottom: `1.5px solid ${PLUM}`, borderLeft: `1.5px solid ${PLUM}` }}
             >
               Open My Reading
             </Button>
@@ -124,7 +124,7 @@ export default function GeneralConsultation() {
           <Section style={{ padding: '28px 40px', textAlign: 'center' }}>
             <Button
               href="https://www.astroved.com/reports/yearly-horoscope-predictions?promo=SL_horoscope_predictions"
-              style={{ backgroundColor: 'transparent', color: PLUM, fontWeight: 'bold', fontSize: '14px', fontFamily: fontSerif, padding: '12px 32px', textDecoration: 'none', display: 'inline-block', border: `1.5px solid ${PLUM}`, borderRadius: '0' }}
+              style={{ backgroundColor: 'transparent', color: PLUM, fontWeight: 'bold', fontSize: '14px', fontFamily: fontSerif, padding: '12px 32px', textDecoration: 'none', display: 'inline-block', borderTop: `1.5px solid ${PLUM}`, borderRight: `1.5px solid ${PLUM}`, borderBottom: `1.5px solid ${PLUM}`, borderLeft: `1.5px solid ${PLUM}` }}
             >
               Show Me My Reading
             </Button>
@@ -147,7 +147,7 @@ export default function GeneralConsultation() {
             <Section style={{ textAlign: 'center' }}>
               <Button
                 href="https://www.astroved.com/reports/yearly-horoscope-predictions?promo=SL_horoscope_predictions"
-                style={{ backgroundColor: PLUM, color: WHITE, fontWeight: 'bold', fontSize: '14px', fontFamily: fontSerif, padding: '12px 32px', textDecoration: 'none', display: 'inline-block', border: `1.5px solid ${PLUM}`, borderRadius: '0' }}
+                style={{ backgroundColor: PLUM, color: WHITE, fontWeight: 'bold', fontSize: '14px', fontFamily: fontSerif, padding: '12px 32px', textDecoration: 'none', display: 'inline-block', borderTop: `1.5px solid ${PLUM}`, borderRight: `1.5px solid ${PLUM}`, borderBottom: `1.5px solid ${PLUM}`, borderLeft: `1.5px solid ${PLUM}` }}
               >
                 Unlock Reading
               </Button>
@@ -160,7 +160,7 @@ export default function GeneralConsultation() {
 
           {/* DISCOUNT BADGE — small serif, thin plum rectangle */}
           <Section style={{ padding: '24px 40px', textAlign: 'center' }}>
-            <Text style={{ color: PLUM, fontSize: '12px', fontFamily: fontSerif, fontStyle: 'italic', letterSpacing: '0.3px', border: `1px solid ${HAIRLINE}`, display: 'inline-block', padding: '6px 20px', borderRadius: '0', margin: 0 }}>
+            <Text style={{ color: PLUM, fontSize: '12px', fontFamily: fontSerif, fontStyle: 'italic', letterSpacing: '0.3px', borderTop: `1px solid ${HAIRLINE}`, borderRight: `1px solid ${HAIRLINE}`, borderBottom: `1px solid ${HAIRLINE}`, borderLeft: `1px solid ${HAIRLINE}`, display: 'inline-block', padding: '6px 20px', margin: 0 }}>
               Flat 25% off — today only
             </Text>
           </Section>
@@ -169,7 +169,7 @@ export default function GeneralConsultation() {
           <Section style={{ padding: '0 40px 16px', textAlign: 'center' }}>
             <Button
               href="https://www.astroved.com/reports/yearly-horoscope-predictions?promo=SL_horoscope_predictions"
-              style={{ backgroundColor: PLUM, color: WHITE, fontWeight: 'bold', fontSize: '15px', fontFamily: fontSerif, padding: '14px 40px', textDecoration: 'none', display: 'inline-block', border: `1.5px solid ${PLUM}`, borderRadius: '0' }}
+              style={{ backgroundColor: PLUM, color: WHITE, fontWeight: 'bold', fontSize: '15px', fontFamily: fontSerif, padding: '14px 40px', textDecoration: 'none', display: 'inline-block', borderTop: `1.5px solid ${PLUM}`, borderRight: `1.5px solid ${PLUM}`, borderBottom: `1.5px solid ${PLUM}`, borderLeft: `1.5px solid ${PLUM}` }}
             >
               Get My Reading Now
             </Button>

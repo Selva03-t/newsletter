@@ -22,7 +22,7 @@ export default function CareerWealth() {
       </Preview>
 
       <Body style={{ backgroundColor: WHITE, margin: 0, padding: '40px 0', fontFamily: fontSans }}>
-        <Container style={{ maxWidth: '640px', margin: '0 auto', backgroundColor: WHITE, border: `1px solid ${DIVIDER}` }}>
+        <Container style={{ maxWidth: '640px', margin: '0 auto', backgroundColor: WHITE, borderTop: `1px solid ${DIVIDER}`, borderRight: `1px solid ${DIVIDER}`, borderBottom: `1px solid ${DIVIDER}`, borderLeft: `1px solid ${DIVIDER}` }}>
 
 
 
@@ -192,7 +192,7 @@ export default function CareerWealth() {
 
           {/* UNLOCK — bordered rectangle, not filled dark box */}
           <Section style={{ padding: '32px 40px' }}>
-            <Section style={{ border: `1px solid ${CHARCOAL}`, backgroundColor: WHITE, padding: '28px 28px' }}>
+            <Section style={{ borderTop: `1px solid ${CHARCOAL}`, borderRight: `1px solid ${CHARCOAL}`, borderBottom: `1px solid ${CHARCOAL}`, borderLeft: `1px solid ${CHARCOAL}`, backgroundColor: WHITE, padding: '28px 28px' }}>
               <Text
                 style={{
                   color: AMBER,

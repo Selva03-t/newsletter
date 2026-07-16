@@ -117,7 +117,7 @@ export default function SadeSatis() {
                 Saturn enters Aries soon. Prepare before the shift.
               </Text>
               
-              <Text style={{ color: SAFFRON, fontSize: '12px', fontWeight: 'bold', letterSpacing: '1px', fontFamily: fontSans, border: `1px solid ${GOLD}`, display: 'inline-block', padding: '6px 20px', margin: '0 0 24px 0', backgroundColor: GOLD_LIGHT }}>
+              <Text style={{ color: SAFFRON, fontSize: '12px', fontWeight: 'bold', letterSpacing: '1px', fontFamily: fontSans, borderTop: `1px solid ${GOLD}`, borderRight: `1px solid ${GOLD}`, borderBottom: `1px solid ${GOLD}`, borderLeft: `1px solid ${GOLD}`, display: 'inline-block', padding: '6px 20px', margin: '0 0 24px 0', backgroundColor: GOLD_LIGHT }}>
                 ◈ Claim 25% Off Today ◈
               </Text>
               

@@ -67,7 +67,7 @@ export default function SadeSati() {
 
           {/* WHITE REVEAL CARD */}
           <Section style={{ padding: '0 32px 24px' }}>
-            <Section style={{ backgroundColor: WHITE, padding: '28px 28px', border: `1px solid #D8D0F0` }}>
+            <Section style={{ backgroundColor: WHITE, padding: '28px 28px', borderTop: '1px solid #D8D0F0', borderRight: '1px solid #D8D0F0', borderBottom: '1px solid #D8D0F0', borderLeft: '1px solid #D8D0F0' }}>
               <Text style={{ color: PURPLE_BRIGHT, fontSize: '10px', fontWeight: 'bold', letterSpacing: '2.5px', textTransform: 'uppercase', margin: '0 0 8px 0' }}>
                 ◆ WHAT THIS REVEALS
               </Text>
@@ -138,7 +138,7 @@ export default function SadeSati() {
               <Section style={{ textAlign: 'center' }}>
                 <Button
                   href="https://www.astroved.com/reports/yearly-horoscope-predictions?promo=SL_horoscope_predictions"
-                  style={{ backgroundColor: 'transparent', color: GOLD, fontWeight: 'bold', fontSize: '14px', padding: '11px 28px', textDecoration: 'none', display: 'inline-block', borderRadius: '4px', border: `1px solid ${GOLD}` }}
+                  style={{ backgroundColor: 'transparent', color: GOLD, fontWeight: 'bold', fontSize: '14px', padding: '11px 28px', textDecoration: 'none', display: 'inline-block', borderTop: `1px solid ${GOLD}`, borderRight: `1px solid ${GOLD}`, borderBottom: `1px solid ${GOLD}`, borderLeft: `1px solid ${GOLD}` }}
                 >
                   Unlock Reading
                 </Button>
@@ -148,7 +148,7 @@ export default function SadeSati() {
 
           {/* DISCOUNT BADGE — white pill, gold border */}
           <Section style={{ padding: '0 40px 20px', textAlign: 'center' }}>
-            <Text style={{ color: GOLD, fontSize: '12px', fontWeight: 'bold', letterSpacing: '1.5px', textTransform: 'uppercase', backgroundColor: WHITE, border: `1px solid ${GOLD}`, display: 'inline-block', padding: '6px 20px', margin: 0 }}>
+            <Text style={{ color: GOLD, fontSize: '12px', fontWeight: 'bold', letterSpacing: '1.5px', textTransform: 'uppercase', backgroundColor: WHITE, borderTop: `1px solid ${GOLD}`, borderRight: `1px solid ${GOLD}`, borderBottom: `1px solid ${GOLD}`, borderLeft: `1px solid ${GOLD}`, display: 'inline-block', padding: '6px 20px', margin: 0 }}>
               ⟲ FLAT 25% OFF Today ⟲
             </Text>
           </Section>

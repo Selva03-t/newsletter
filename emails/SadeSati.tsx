@@ -31,11 +31,32 @@ export default function SadeSati() {
 
 
 
-          {/* URGENCY STRIP — no border, diamond glyphs */}
-          <Section style={{ padding: '4px 40px 20px', textAlign: 'center' }}>
-            <Text style={{ color: PURPLE_BRIGHT, fontSize: '12px', fontWeight: 'bold', fontFamily: fontSans, letterSpacing: '2px', textTransform: 'uppercase', margin: 0 }}>
-              ◆ July 20 · ONLY 3 DAYS LEFT ◆
-            </Text>
+          {/* URGENCY STRIP — dropping tag */}
+          <Section style={{ paddingBottom: '20px' }}>
+            <table align="center" border={0} cellPadding="0" cellSpacing="0" role="presentation">
+              <tbody>
+                <tr>
+                  <td style={{
+                    backgroundColor: PURPLE_BRIGHT,
+                    padding: '12px 36px',
+                    borderRadius: '12px',
+                    textAlign: 'center',
+                  }}>
+                    <Text style={{ 
+                      color: WHITE, 
+                      fontSize: '15px', 
+                      fontWeight: 'bold', 
+                      fontFamily: fontSans, 
+                      letterSpacing: '0.5px',
+                      textTransform: 'uppercase',
+                      margin: 0
+                    }}>
+                      ⏳ ONLY 3 DAYS LEFT
+                    </Text>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
           </Section>
 
           {/* HEADLINE */}
@@ -113,23 +134,22 @@ export default function SadeSati() {
                   </Column>
                 </Row>
               </Section>
+              {/* CTA #2 — Consultation */}
+              <Section style={{ textAlign: 'center', marginTop: '24px' }}>
+                <Button
+                  href="https://www.astroved.com/AstrologerScheduler.aspx?id=115&promo=SL_MM_LAC"
+                  style={{ backgroundColor: PURPLE_BRIGHT, color: WHITE, fontWeight: 'bold', fontSize: '14px', padding: '13px 36px', textDecoration: 'none', display: 'inline-block', borderRadius: '6px' }}
+                >
+                  Book Sade Sati Consultation
+                </Button>
+                <Text style={{ color: GREY, fontSize: '11px', fontFamily: fontSans, fontStyle: 'italic', margin: '8px 0 0 0' }}>
+                  Speak with a certified Vedic astrologer about your Saturn transit
+                </Text>
+              </Section>
             </Section>
           </Section>
 
-          {/* CTA #2 — Sade Sati Consultation */}
-          <Section style={{ padding: '0 40px 8px', textAlign: 'center' }}>
-            <Button
-              href="https://www.astroved.com/AstrologerScheduler.aspx?id=115&promo=SL_MM_LAC"
-              style={{ backgroundColor: PURPLE_BRIGHT, color: WHITE, fontWeight: 'bold', fontSize: '14px', padding: '13px 36px', textDecoration: 'none', display: 'inline-block', borderRadius: '6px' }}
-            >
-              Book Sade Sati Consultation
-            </Button>
-            <Text style={{ color: GREY, fontSize: '11px', fontFamily: fontSans, fontStyle: 'italic', margin: '8px 0 0 0' }}>
-              Speak with a certified Vedic astrologer about your Saturn transit
-            </Text>
-          </Section>
-
-          {/* DARK UNLOCK BOX — only dark fill in this template */}
+          {/* DARK UNLOCK BOX — original */}
           <Section style={{ padding: '0 32px 28px' }}>
             <Section style={{ backgroundColor: PURPLE_DARK, padding: '28px 28px' }}>
               <Text style={{ color: GOLD, fontSize: '10px', fontWeight: 'bold', letterSpacing: '2.5px', textTransform: 'uppercase', margin: '0 0 10px 0', textAlign: 'center' }}>
@@ -156,7 +176,7 @@ export default function SadeSati() {
             </Text>
           </Section>
 
-          {/* CTA #3 — Saturn Remedy */}
+          {/* CTA #3 — Remedy */}
           <Section style={{ padding: '0 40px 8px', textAlign: 'center' }}>
             <Button
               href="https://www.astroved.com/dosha-pariharam/?promo=SL_MM_Dosha_Remedies"
@@ -164,9 +184,6 @@ export default function SadeSati() {
             >
               Get My Remedy Plan
             </Button>
-            <Text style={{ color: GREY, fontSize: '11px', fontFamily: fontSans, fontStyle: 'italic', margin: '8px 0 0 0' }}>
-              Personalized puja &amp; pariharam to ease Saturn's influence
-            </Text>
           </Section>
 
           {/* REASSURANCE */}
@@ -187,16 +204,11 @@ export default function SadeSati() {
             </Text>
           </Section>
 
-          {/* FOOTER */}
-          <Section style={{ padding: '20px 40px', textAlign: 'center', borderTop: `1px solid #D8D0F0` }}>
-            <Text style={{ color: PURPLE_DEEP, fontSize: '13px', fontWeight: 'bold', margin: '0 0 4px 0' }}>AstroVed</Text>
-            <Text style={{ color: GREY, fontSize: '11px', margin: '0 0 10px 0' }}>AstroVed.com Pvt Ltd</Text>
-            <Text style={{ color: GREY, fontSize: '11px', margin: 0 }}>
-              <Link href="https://www.astroved.com/unsubscribe" style={{ color: PURPLE_BRIGHT, textDecoration: 'underline' }}>Unsubscribe</Link>
-              {'  ·  '}
-              <Link href="https://www.astroved.com/privacy-policy" style={{ color: GREY, textDecoration: 'underline' }}>Privacy Policy</Link>
-              {'  ·  '}
-              <Link href="https://www.astroved.com/" style={{ color: GREY, textDecoration: 'underline' }}>View in Browser</Link>
+          {/* FOOTER — single line compact */}
+          <Section style={{ padding: '16px 40px', textAlign: 'center', borderTop: '1px solid #D8D0F0' }}>
+            <Text style={{ color: GREY, fontSize: '12px', fontFamily: fontSans, margin: 0 }}>
+              © 2026 Astroved.com{'  │  '}Astroved.com Pvt Ltd{'  │  '}
+              <Link href="https://www.astroved.com/unsubscribe" style={{ color: GREY, textDecoration: 'underline' }}>Unsubscribe</Link>
             </Text>
           </Section>
 

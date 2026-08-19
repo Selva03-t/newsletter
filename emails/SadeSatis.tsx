@@ -5,19 +5,19 @@ import {
 } from '@react-email/components';
 
 // ── Vedic Saffron & Sacred Maroon palette ─────────────────────────────────────
-const PARCHMENT   = '#FDF6EC';
-const SAFFRON     = '#D97706';
-const VERMILLION  = '#9A2B1D';
-const BURGUNDY    = '#7C1D1D';
-const GOLD        = '#D4AF37';
-const GOLD_LIGHT  = '#FEF9E7';
-const CREAM       = '#FFFBF5';
-const DARK        = '#1C0A00';
-const GREY        = '#78716C';
-const WHITE       = '#FFFFFF';
-const HAIRLINE    = '#E8D5B0';
-const fontSerif   = 'Georgia, "Times New Roman", serif';
-const fontSans    = '"Helvetica Neue", Arial, sans-serif';
+const PARCHMENT = '#FDF6EC';
+const SAFFRON = '#D97706';
+const VERMILLION = '#9A2B1D';
+const BURGUNDY = '#7C1D1D';
+const GOLD = '#D4AF37';
+const GOLD_LIGHT = '#FEF9E7';
+const CREAM = '#FFFBF5';
+const DARK = '#1C0A00';
+const GREY = '#78716C';
+const WHITE = '#FFFFFF';
+const HAIRLINE = '#E8D5B0';
+const fontSerif = 'Georgia, "Times New Roman", serif';
+const fontSans = '"Helvetica Neue", Arial, sans-serif';
 
 export default function SadeSatis() {
   return (
@@ -35,7 +35,7 @@ export default function SadeSatis() {
 
           {/* ORNAMENTAL DOUBLE RULE */}
           <Section style={{ padding: '0 40px 16px', textAlign: 'center' }}>
-            
+
           </Section>
 
           {/* HEADLINE & URGENCY */}
@@ -108,28 +108,44 @@ export default function SadeSatis() {
           </Section>
 
           {/* DARK UNLOCK BOX & DISCOUNT */}
-          <Section style={{ padding: '8px 32px 32px' }}>
-            <Section style={{ backgroundColor: BURGUNDY, padding: '32px 24px', textAlign: 'center' }}>
+          <Section style={{ padding: '8px 32px 24px' }}>
+            <Section style={{ backgroundColor: BURGUNDY, padding: '28px 24px', textAlign: 'center' }}>
               <Text style={{ color: GOLD, fontSize: '11px', fontWeight: 'bold', letterSpacing: '2px', textTransform: 'uppercase', fontFamily: fontSans, margin: '0 0 12px 0' }}>
                 🔒 The Window is Closing
               </Text>
               <Text style={{ color: WHITE, fontSize: '18px', fontWeight: 'bold', margin: '0 0 16px 0', lineHeight: '1.4' }}>
                 Saturn enters Aries soon. Prepare before the shift.
               </Text>
-              
-              <Text style={{ color: SAFFRON, fontSize: '12px', fontWeight: 'bold', letterSpacing: '1px', fontFamily: fontSans, borderTop: `1px solid ${GOLD}`, borderRight: `1px solid ${GOLD}`, borderBottom: `1px solid ${GOLD}`, borderLeft: `1px solid ${GOLD}`, display: 'inline-block', padding: '6px 20px', margin: '0 0 24px 0', backgroundColor: GOLD_LIGHT }}>
+              <Text style={{ color: SAFFRON, fontSize: '12px', fontWeight: 'bold', letterSpacing: '1px', fontFamily: fontSans, borderTop: `1px solid ${GOLD}`, borderRight: `1px solid ${GOLD}`, borderBottom: `1px solid ${GOLD}`, borderLeft: `1px solid ${GOLD}`, display: 'inline-block', padding: '6px 20px', margin: 0, backgroundColor: GOLD_LIGHT }}>
                 ◈ Claim 25% Off Today ◈
               </Text>
-              
-              <Section>
-                <Button
-                  href="https://www.astroved.com/reports/yearly-horoscope-predictions?promo=SL_horoscope_predictions"
-                  style={{ backgroundColor: GOLD, color: BURGUNDY, fontWeight: 'bold', fontSize: '15px', fontFamily: fontSans, padding: '14px 32px', textDecoration: 'none', display: 'inline-block', borderRadius: '4px' }}
-                >
-                  Access My Vedic Defense Plan
-                </Button>
-              </Section>
             </Section>
+          </Section>
+
+          {/* CTA #2 — Sade Sati Consultation */}
+          <Section style={{ padding: '16px 40px 8px', textAlign: 'center' }}>
+            <Button
+              href="https://www.astroved.com/AstrologerScheduler.aspx?id=115&promo=SL_MM_LAC"
+              style={{ backgroundColor: VERMILLION, color: WHITE, fontWeight: 'bold', fontSize: '14px', fontFamily: fontSans, padding: '13px 36px', textDecoration: 'none', display: 'inline-block', borderRadius: '4px' }}
+            >
+              Book Sade Sati Consultation
+            </Button>
+            <Text style={{ color: GREY, fontSize: '11px', fontFamily: fontSans, fontStyle: 'italic', margin: '8px 0 0 0' }}>
+              Speak with a certified Vedic astrologer about your Saturn transit
+            </Text>
+          </Section>
+
+          {/* CTA #3 — Saturn Remedy */}
+          <Section style={{ padding: '0 40px 16px', textAlign: 'center' }}>
+            <Button
+              href="https://www.astroved.com/dosha-pariharam/?promo=SL_MM_Dosha_Remedies"
+              style={{ backgroundColor: BURGUNDY, color: GOLD, fontWeight: 'bold', fontSize: '15px', fontFamily: fontSans, padding: '14px 40px', textDecoration: 'none', display: 'inline-block', borderRadius: '4px' }}
+            >
+              Get My Remedy Plan
+            </Button>
+            <Text style={{ color: GREY, fontSize: '11px', fontFamily: fontSans, fontStyle: 'italic', margin: '8px 0 0 0' }}>
+              Personalized puja &amp; pariharam to ease Saturn's influence
+            </Text>
           </Section>
 
           {/* FOOTER */}

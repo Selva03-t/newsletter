@@ -5,14 +5,14 @@ import {
 } from '@react-email/components';
 
 // Editorial Classic palette — white bg, muted plum serif
-const WHITE    = '#FFFFFF';
-const PLUM     = '#6B4E86';
+const WHITE = '#FFFFFF';
+const PLUM = '#6B4E86';
 const HAIRLINE = '#D4C4E0';
-const DARK     = '#2D2D2D';
-const GREY     = '#6B7280';
-const MIDGREY  = '#5C4E6A';
+const DARK = '#2D2D2D';
+const GREY = '#6B7280';
+const MIDGREY = '#5C4E6A';
 const fontSerif = 'Georgia, "Times New Roman", serif';
-const fontSans  = '"Helvetica Neue", Arial, sans-serif';
+const fontSans = '"Helvetica Neue", Arial, sans-serif';
 
 export default function GeneralConsultation() {
   return (
@@ -25,11 +25,11 @@ export default function GeneralConsultation() {
       <Body style={{ backgroundColor: WHITE, margin: 0, padding: '40px 0', fontFamily: fontSerif }}>
         <Container style={{ maxWidth: '600px', margin: '0 auto', backgroundColor: WHITE }}>
 
-          
 
 
 
-        
+
+
           {/* URGENCY — italic serif, no border, no glyphs */}
           <Section style={{ padding: '20px 40px', textAlign: 'center' }}>
             <Text style={{ color: MIDGREY, fontSize: '12px', fontStyle: 'italic', fontFamily: fontSerif, letterSpacing: '0.3px', margin: 0 }}>
@@ -71,7 +71,7 @@ export default function GeneralConsultation() {
               What This Reveals
             </Text>
             <Text style={{ color: DARK, fontSize: '17px', fontWeight: 'bold', fontFamily: fontSerif, margin: 0, lineHeight: '1.4' }}>
-             
+
             </Text>
           </Section>
 

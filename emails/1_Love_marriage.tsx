@@ -4,15 +4,15 @@ import {
   Section, Row, Column, Img, Text, Button, Link, Hr,
 } from '@react-email/components';
 
-const CREAM       = '#FFFAF0';
-const AMBER       = '#D97706';
+const CREAM = '#FFFAF0';
+const AMBER = '#D97706';
 const AMBER_LIGHT = '#FEF3C7';
-const AMBER_DEEP  = '#92400E';
-const CHARCOAL    = '#27272A';
-const GREY        = '#71717A';
-const WHITE       = '#FFFFFF';
-const DIVIDER     = '#FDE68A';
-const fontSans    = '"Helvetica Neue", Arial, sans-serif';
+const AMBER_DEEP = '#92400E';
+const CHARCOAL = '#27272A';
+const GREY = '#71717A';
+const WHITE = '#FFFFFF';
+const DIVIDER = '#FDE68A';
+const fontSans = '"Helvetica Neue", Arial, sans-serif';
 
 export default function LoveMarriageRecurring() {
   return (

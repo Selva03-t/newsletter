@@ -4,16 +4,16 @@ import {
   Section, Row, Column, Img, Text, Button, Link, Hr,
 } from '@react-email/components';
 
-const IVORY       = '#FFFBF5';
-const TERRA       = '#C2714F';
-const TERRA_DEEP  = '#9A4E30';
+const IVORY = '#FFFBF5';
+const TERRA = '#C2714F';
+const TERRA_DEEP = '#9A4E30';
 const TERRA_LIGHT = '#FEF0E8';
-const TERRA_TINT  = '#FDF5EE';
-const DARK        = '#292219';
-const GREY        = '#7B6E65';
-const WHITE       = '#FFFFFF';
-const fontSerif   = 'Georgia, "Times New Roman", serif';
-const fontSans    = '"Helvetica Neue", Arial, sans-serif';
+const TERRA_TINT = '#FDF5EE';
+const DARK = '#292219';
+const GREY = '#7B6E65';
+const WHITE = '#FFFFFF';
+const fontSerif = 'Georgia, "Times New Roman", serif';
+const fontSans = '"Helvetica Neue", Arial, sans-serif';
 
 export default function GeneralConsultationNewCustomer() {
   return (
@@ -132,8 +132,8 @@ export default function GeneralConsultationNewCustomer() {
           {/* CTA #2 */}
           <Section style={{ padding: '0 40px 32px', textAlign: 'center' }}>
             <Button href="https://www.astroved.com/reports/yearly-horoscope-predictions?promo=SL_horoscope_predictions"
-              style={{ backgroundColor: WHITE, color: TERRA_DEEP, fontWeight: 'bold', fontSize: '15px', padding: '13px 36px', textDecoration: 'none', display: 'inline-block', border: `2px solid ${TERRA}` }}>
-              See My Full Picture
+              style={{ backgroundColor: TERRA, color: WHITE, fontWeight: 'bold', fontSize: '15px', padding: '14px 36px', textDecoration: 'none', display: 'inline-block' }}>
+              Explore My Chart
             </Button>
           </Section>
 

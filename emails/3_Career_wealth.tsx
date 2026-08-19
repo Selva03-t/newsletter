@@ -4,16 +4,16 @@ import {
   Section, Row, Column, Img, Text, Button, Link, Hr,
 } from '@react-email/components';
 
-const MINT          = '#F0FDF4';
-const EMERALD       = '#047857';
-const EMERALD_MID   = '#059669';
+const MINT = '#F0FDF4';
+const EMERALD = '#047857';
+const EMERALD_MID = '#059669';
 const EMERALD_LIGHT = '#ECFDF5';
-const DARK          = '#064E3B';
-const CHARCOAL      = '#1F2937';
-const GREY          = '#6B7280';
-const WHITE         = '#FFFFFF';
-const DIVIDER       = '#D1FAE5';
-const fontSans    = '"Helvetica Neue", Arial, sans-serif';
+const DARK = '#064E3B';
+const CHARCOAL = '#1F2937';
+const GREY = '#6B7280';
+const WHITE = '#FFFFFF';
+const DIVIDER = '#D1FAE5';
+const fontSans = '"Helvetica Neue", Arial, sans-serif';
 
 export default function CareerWealthWinBack() {
   return (

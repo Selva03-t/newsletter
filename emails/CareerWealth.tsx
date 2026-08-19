@@ -5,13 +5,13 @@ import {
 } from '@react-email/components';
 
 // Modern Dashboard palette — white bg, amber + charcoal
-const WHITE      = '#FFFFFF';
-const CHARCOAL   = '#1F2937';
-const AMBER      = '#B8860B';
+const WHITE = '#FFFFFF';
+const CHARCOAL = '#1F2937';
+const AMBER = '#B8860B';
 const AMBERLIGHT = '#FDF8EC';
-const GREY       = '#6B7280';
-const DIVIDER    = '#E5E7EB';
-const fontSans   = '"Helvetica Neue", Arial, sans-serif';
+const GREY = '#6B7280';
+const DIVIDER = '#E5E7EB';
+const fontSans = '"Helvetica Neue", Arial, sans-serif';
 
 export default function CareerWealth() {
   return (
@@ -126,7 +126,7 @@ export default function CareerWealth() {
                 margin: '0 0 24px 0',
               }}
             >
-              
+
             </Text>
           </Section>
 

@@ -5,16 +5,16 @@ import {
 } from '@react-email/components';
 
 // ── Warm Terracotta palette ────────────────────────────────────────────────────
-const IVORY       = '#FFFBF5';
-const TERRA       = '#C2714F';
-const TERRA_DEEP  = '#9A4E30';
+const IVORY = '#FFFBF5';
+const TERRA = '#C2714F';
+const TERRA_DEEP = '#9A4E30';
 const TERRA_LIGHT = '#FEF0E8';
-const TERRA_TINT  = '#FDF5EE';
-const DARK        = '#292219';
-const GREY        = '#7B6E65';
-const WHITE       = '#FFFFFF';
-const fontSerif   = 'Georgia, "Times New Roman", serif';
-const fontSans    = '"Helvetica Neue", Arial, sans-serif';
+const TERRA_TINT = '#FDF5EE';
+const DARK = '#292219';
+const GREY = '#7B6E65';
+const WHITE = '#FFFFFF';
+const fontSerif = 'Georgia, "Times New Roman", serif';
+const fontSans = '"Helvetica Neue", Arial, sans-serif';
 
 // NEW CUSTOMER NURTURE — General Consultation offer · Warm welcome, discovery tone
 // Audience: 0–30 day new customers — NO absence/lapse language
@@ -32,7 +32,7 @@ export default function GeneralConsultations() {
           {/* HEADER — terracotta top accent */}
           <Section style={{ backgroundColor: TERRA, padding: '6px 0', textAlign: 'center' }} />
           <Section style={{ padding: '24px 40px 20px', textAlign: 'center' }}>
-            
+
           </Section>
 
           {/* URGENCY STRIP — italic centered, terracotta, no glyphs */}
@@ -90,7 +90,7 @@ export default function GeneralConsultations() {
               ◆ WHAT YOUR READING EXPLORES
             </Text>
             <Text style={{ color: DARK, fontSize: '17px', fontWeight: 'bold', fontFamily: fontSerif, margin: '0 0 20px 0', lineHeight: '1.4' }}>
-            
+
             </Text>
           </Section>
 
@@ -145,7 +145,7 @@ export default function GeneralConsultations() {
               href="https://www.astroved.com/reports/yearly-horoscope-predictions?promo=SL_horoscope_predictions"
               style={{ backgroundColor: WHITE, color: TERRA_DEEP, fontWeight: 'bold', fontSize: '15px', fontFamily: fontSans, padding: '13px 36px', textDecoration: 'none', display: 'inline-block', borderTop: `2px solid ${TERRA}`, borderRight: `2px solid ${TERRA}`, borderBottom: `2px solid ${TERRA}`, borderLeft: `2px solid ${TERRA}` }}
             >
-              Review My Planetary Periods
+              Get Your General Consultation
             </Button>
           </Section>
 
@@ -171,7 +171,7 @@ export default function GeneralConsultations() {
                   href="https://www.astroved.com/reports/yearly-horoscope-predictions?promo=SL_horoscope_predictions"
                   style={{ backgroundColor: TERRA, color: WHITE, fontWeight: 'bold', fontSize: '14px', fontFamily: fontSans, padding: '12px 28px', textDecoration: 'none', display: 'inline-block', borderRadius: '6px' }}
                 >
-                  Unlock Personal Guidance
+                  Get Your General Consultation
                 </Button>
               </Section>
             </Section>
@@ -190,7 +190,7 @@ export default function GeneralConsultations() {
               href="https://www.astroved.com/reports/yearly-horoscope-predictions?promo=SL_horoscope_predictions"
               style={{ backgroundColor: TERRA, color: WHITE, fontWeight: 'bold', fontSize: '15px', fontFamily: fontSans, padding: '15px 44px', textDecoration: 'none', display: 'inline-block', borderRadius: '6px' }}
             >
-              See My Full Vedic Blueprint
+              Get Your General Consultation
             </Button>
           </Section>
 

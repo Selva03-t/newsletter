@@ -5,17 +5,17 @@ import {
 } from '@react-email/components';
 
 // ── Golden Hour / Warm Amber palette ──────────────────────────────────────────
-const CREAM       = '#FFF8EE';
-const AMBER       = '#D97706';
-const AMBER_DEEP  = '#B45309';
+const CREAM = '#FFF8EE';
+const AMBER = '#D97706';
+const AMBER_DEEP = '#B45309';
 const AMBER_LIGHT = '#FFFBEB';
-const AMBER_TINT  = '#FEF3C7';
-const CORAL       = '#EA580C';
-const DARK        = '#292524';
-const GREY        = '#78716C';
-const WHITE       = '#FFFFFF';
-const fontSans    = '"Helvetica Neue", Arial, sans-serif';
-const fontSerif   = 'Georgia, "Times New Roman", serif';
+const AMBER_TINT = '#FEF3C7';
+const CORAL = '#EA580C';
+const DARK = '#292524';
+const GREY = '#78716C';
+const WHITE = '#FFFFFF';
+const fontSans = '"Helvetica Neue", Arial, sans-serif';
+const fontSerif = 'Georgia, "Times New Roman", serif';
 
 // RECURRING / EVERGREEN / PAID TRAFFIC — Love & Marriage offer
 // Audience: broad — must work every month + cold paid traffic, no prior relationship assumed

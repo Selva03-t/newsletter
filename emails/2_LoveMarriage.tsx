@@ -4,12 +4,12 @@ import {
   Section, Row, Column, Img, Text, Button, Link, Hr,
 } from '@react-email/components';
 
-const NAVY     = '#0B162C';
-const GOLD     = '#D4AF37';
-const CREAM    = '#F4E9C9';
+const NAVY = '#0B162C';
+const GOLD = '#D4AF37';
+const CREAM = '#F4E9C9';
 const OFFWHITE = '#F8F6F1';
-const WHITE    = '#FFFFFF';
-const MUTED    = '#6B7280';
+const WHITE = '#FFFFFF';
+const MUTED = '#6B7280';
 const CARDGOLD = '#FBF6E9';
 const fontStack = 'Georgia, "Times New Roman", serif';
 const sansStack = '"Helvetica Neue", Arial, sans-serif';
@@ -75,7 +75,7 @@ export default function LoveMarriage() {
                 ◆ WHAT THIS REVEALS
               </Text>
               <Text style={{ color: NAVY, fontSize: '17px', fontWeight: 'bold', fontFamily: fontStack, margin: '0 0 20px 0', lineHeight: '1.4' }}>
-               
+
               </Text>
 
               <Section style={{ borderLeft: `3px solid ${GOLD}`, backgroundColor: CARDGOLD, padding: '14px 16px', marginBottom: '12px' }}>

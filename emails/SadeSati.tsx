@@ -5,18 +5,18 @@ import {
 } from '@react-email/components';
 
 // Alert Purple palette
-const LAVENDER     = '#EDE9F7';
-const PURPLE_BRIGHT= '#6D28D9';
-const PURPLE_DEEP  = '#4C1D95';
-const PURPLE_DARK  = '#3B0F70';
-const GOLD         = '#D4AF37';
-const WHITE        = '#FFFFFF';
-const DARK         = '#1F2937';
-const GREY         = '#6B7280';
-const CREAM        = '#F4E9C9';
-const CARD_LAVENDER= '#F3F0FC';
-const fontSans     = '"Helvetica Neue", Arial, sans-serif';
-const fontSerif    = 'Georgia, "Times New Roman", serif';
+const LAVENDER = '#EDE9F7';
+const PURPLE_BRIGHT = '#6D28D9';
+const PURPLE_DEEP = '#4C1D95';
+const PURPLE_DARK = '#3B0F70';
+const GOLD = '#D4AF37';
+const WHITE = '#FFFFFF';
+const DARK = '#1F2937';
+const GREY = '#6B7280';
+const CREAM = '#F4E9C9';
+const CARD_LAVENDER = '#F3F0FC';
+const fontSans = '"Helvetica Neue", Arial, sans-serif';
+const fontSerif = 'Georgia, "Times New Roman", serif';
 
 export default function SadeSati() {
   return (
@@ -72,7 +72,7 @@ export default function SadeSati() {
                 ◆ WHAT THIS REVEALS
               </Text>
               <Text style={{ color: DARK, fontSize: '17px', fontWeight: 'bold', margin: '0 0 20px 0', lineHeight: '1.4' }}>
-                
+
               </Text>
 
               {/* Reveal Row 1 */}
@@ -116,14 +116,17 @@ export default function SadeSati() {
             </Section>
           </Section>
 
-          {/* CTA #2 */}
-          <Section style={{ padding: '0 40px 28px', textAlign: 'center' }}>
+          {/* CTA #2 — Sade Sati Consultation */}
+          <Section style={{ padding: '0 40px 8px', textAlign: 'center' }}>
             <Button
-              href="https://www.astroved.com/reports/yearly-horoscope-predictions?promo=SL_horoscope_predictions"
-              style={{ backgroundColor: PURPLE_BRIGHT, color: WHITE, fontWeight: 'bold', fontSize: '15px', padding: '14px 36px', textDecoration: 'none', display: 'inline-block', borderRadius: '6px' }}
+              href="https://www.astroved.com/AstrologerScheduler.aspx?id=115&promo=SL_MM_LAC"
+              style={{ backgroundColor: PURPLE_BRIGHT, color: WHITE, fontWeight: 'bold', fontSize: '14px', padding: '13px 36px', textDecoration: 'none', display: 'inline-block', borderRadius: '6px' }}
             >
-              Show Me My Reading
+              Book Sade Sati Consultation
             </Button>
+            <Text style={{ color: GREY, fontSize: '11px', fontFamily: fontSans, fontStyle: 'italic', margin: '8px 0 0 0' }}>
+              Speak with a certified Vedic astrologer about your Saturn transit
+            </Text>
           </Section>
 
           {/* DARK UNLOCK BOX — only dark fill in this template */}
@@ -153,14 +156,17 @@ export default function SadeSati() {
             </Text>
           </Section>
 
-          {/* CTA #3 */}
-          <Section style={{ padding: '0 40px 16px', textAlign: 'center' }}>
+          {/* CTA #3 — Saturn Remedy */}
+          <Section style={{ padding: '0 40px 8px', textAlign: 'center' }}>
             <Button
-              href="https://www.astroved.com/reports/yearly-horoscope-predictions?promo=SL_horoscope_predictions"
-              style={{ backgroundColor: PURPLE_BRIGHT, color: WHITE, fontWeight: 'bold', fontSize: '16px', padding: '16px 44px', textDecoration: 'none', display: 'inline-block', borderRadius: '6px' }}
+              href="https://www.astroved.com/dosha-pariharam/?promo=SL_MM_Dosha_Remedies"
+              style={{ backgroundColor: PURPLE_DARK, color: GOLD, fontWeight: 'bold', fontSize: '15px', padding: '14px 40px', textDecoration: 'none', display: 'inline-block', borderRadius: '6px', borderTop: `1px solid ${GOLD}`, borderRight: `1px solid ${GOLD}`, borderBottom: `1px solid ${GOLD}`, borderLeft: `1px solid ${GOLD}` }}
             >
-              Get My Reading Now
+              Get My Remedy Plan
             </Button>
+            <Text style={{ color: GREY, fontSize: '11px', fontFamily: fontSans, fontStyle: 'italic', margin: '8px 0 0 0' }}>
+              Personalized puja &amp; pariharam to ease Saturn's influence
+            </Text>
           </Section>
 
           {/* REASSURANCE */}
